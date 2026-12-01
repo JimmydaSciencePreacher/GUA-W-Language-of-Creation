@@ -205,3 +205,13 @@ Findings: God's mode of communication does not change His identity. Jesus' parab
 ### Next investigation
 
 **Investigation 053 — The Truth in the Vessel: Revelation, Parable, Reception, and the Limits of the Witness.** Examine Deuteronomy 29:29; Psalm 78:1–8; Matthew 13:10–17 and 34–35; Mark 4:10–34; John 1:1–18; John 6:44–65; John 14:16–26 and 16:12–15; 1 Corinthians 13:9–12; 2 Corinthians 4:6–7; and 1 John 1:1–3. Distinguish truth of revelation from completeness of the Witness's understanding.
+
+## Current continuation: Investigation 054 — From Newton's Query 30 to Photon-Collision Pair Production
+
+Investigation 054 examines Newton's *Opticks*, Query 30; Anderson's 1932 positron photograph; the direct test of mass-energy equivalence by Rainville et al. (2005); the Breit–Wheeler prediction; Burke et al.'s multiphoton light-by-light experiment (1997); STAR's 2021 evidence for electron-positron production in linearly polarized photon collisions; Schwinger's treatment of vacuum polarization and strong-field pair creation; terrestrial gamma-ray-flash-associated positrons; gamma-ray absorption through photon-photon pair production; and related LEP running-coupling and hard-photoproduction research.
+
+**Governing terminology:** retain the seven established GUA-W Creation Language descriptors exactly: **Structure, Framework, Pattern, Constraint, Purpose, Manifestation, and Witness**. Do not substitute Activation or Expression, reorder or rename the descriptors, or revise the Creation Language during this investigation. Terminology refinement is deferred until GUA-W reaches General Completion.
+
+**Central scientific distinction:** electron-positron pairs can arise through more than one physical process. The direct two-photon Breit–Wheeler process, nonlinear multiphoton production in an intense laser field, photon conversion in a nuclear field, strong-field pair creation, and thunderstorm-associated positron production must not be conflated. The investigation classifies each comparison by mechanism, relationship, analogy, or unresolved status and distinguishes observations, measurements, theoretical calculations, mechanisms, and interpretations.
+
+**Repository record:** [Investigation 054](investigations/054-NEWTON-TO-STAR-LIGHT-MATTER-ANTIMATTER-AND-ELECTRON-POSITRON-PAIR-PRODUCTION.md). The investigation is an initial evidence-led record, open to further source verification and review.
