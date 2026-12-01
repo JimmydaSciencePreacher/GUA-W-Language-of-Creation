@@ -68,6 +68,9 @@ This repository begins a new research sequence. No earlier investigation numberi
 
 | [052](investigations/052-GOD-MAKES-HIMSELF-KNOWN-THREEFOLD-REVELATION-AND-HUMAN-COMPREHENSION.md) | God Makes Himself Known: Threefold Revelation and Human Comprehension | Biblical studies, biblical theology, Johannine literature, Christology, pneumatology, hermeneutics, communication theory, cognitive science, epistemology, philosophy of language, and AI evaluation | Initial text-led investigation; examines truthful revelation, parables, reception, and limits of comprehension |
 
+
+| [054](investigations/054-NEWTON-TO-STAR-LIGHT-MATTER-ANTIMATTER-AND-ELECTRON-POSITRON-PAIR-PRODUCTION.md) | From Newton's Query 30 to Photon-Collision Pair Production: Light, Energy, Matter, and Antimatter | History of physics, electromagnetic theory, special relativity, quantum electrodynamics, particle physics, nuclear physics, gamma-ray astrophysics, atmospheric physics, experimental measurement | Initial evidence-led investigation; seven-descriptor comparison and four-question review recorded |
+
 ## Next proposed investigation
 
 Investigation 053 examines the Truth in the Vessel: revelation, parable, reception, and the limits of the Witness. Primary texts: Deuteronomy 29:29; Psalm 78:1–8; Matthew 13:10–17 and 34–35; Mark 4:10–34; John 1:1–18; John 6:44–65; John 14:16–26 and 16:12–15; 1 Corinthians 13:9–12; 2 Corinthians 4:6–7; and 1 John 1:1–3. It will distinguish truth of revelation from completeness of a Witness's comprehension.
