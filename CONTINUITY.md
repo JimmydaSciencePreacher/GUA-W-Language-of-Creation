@@ -280,3 +280,18 @@ The record examines Genesis 1:26–27; 2:19–23; 3:1–7, 20–24; 5:1–2; Isa
 John 1:12–13 attributes the birth of God's children to God while retaining the human response of receiving and believing. Revelation 3:5 presents Christ as the one who promises to confess the overcomer's name before the Father. The investigation distinguishes created identity, human naming, names recorded, and Christ's confession rather than treating all uses of “name” as identical.
 
 **Numbering and continuity:** Investigation 058 has been added. Investigation 059 is the next available number and remains unassigned. Author → Word → Creation → Witness, the Four-Question Study Method, the seven descriptors, and the Triple Constraint Law remain unchanged.
+
+
+## Current continuation: Investigation 059 — What Changed in Genesis 3?
+
+**Investigation 059 — What Changed in Genesis 3? Knowledge, Perception, and the Witness's Reference Point** has been added at `investigations/059-WHAT-CHANGED-IN-GENESIS-3-KNOWLEDGE-PERCEPTION-AND-THE-WITNESS-REFERENCE-POINT.md`.
+
+The record continues Investigation 058 and examines Genesis 2:25; 3:5–7, 10–11, 21–22; and 1 John 3:1–2. It distinguishes the humans' original condition of nakedness without shame from the later knowledge of nakedness, fear, hiding, self-covering, judgment, and God's provision of clothing.
+
+**Central finding:** Genesis records a change in knowledge and perception, followed by changed behavior and relationship. It does not say humanity ceased to be God's creation. The investigation keeps the possibility that the Witness adopted itself as a new reference point as an unresolved hypothesis, not an established textual conclusion.
+
+The record preserves the distinction between direct textual statements, supported inferences, and unresolved questions. It does not claim that knowledge itself was the original sin, that Genesis 3:21 alone establishes a complete doctrine of atonement, or that 1 John 3:1–2 describes the same event as Genesis 3.
+
+**Next upstream question:** Did Adam and Eve acquire a new ability to recognize reality, or did they acquire a new reference point by which they began judging reality—including themselves? The next examination should begin with Genesis 2:16–17; 3:1–6; and 3:22, carefully distinguishing knowledge of good and evil from authority to establish good and evil.
+
+**Numbering and continuity:** Investigation 059 has been added. Investigation 060 is the next available number and remains unassigned. Author → Word → Creation → Witness, the Four-Question Study Method, the seven established descriptors, and the Triple Constraint Law remain unchanged.
