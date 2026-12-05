@@ -196,7 +196,7 @@ Revelation 13:18 calls for wisdom and says that the one with understanding shoul
 
 ### 7.1 The vision changes its focus
 
-John sees the Lamb standing on Mount Sion, and with Him 144,000 having His Father's name written in their foreheads (14:1). The KJV wording in this verse refers to the Lamb's name and His Father's name.
+John sees the Lamb standing on Mount Sion, and with Him 144,000 having His Father's name written in their foreheads (14:1, KJV). **Textual note:** Some modern critical Greek editions and translations include both the Lamb's name and the Father's name here; the KJV follows the shorter wording, “his Father's name.” The investigation therefore distinguishes the KJV wording from the expanded reading rather than silently blending them.
 
 **SOURCE STATES:**
 - The Lamb stands on Mount Sion.
@@ -413,7 +413,7 @@ Author → Word → Creation → Witness remains unchanged. The seven establishe
 6. The second beast causes a mark to be received on the right hand or forehead (13:16).
 7. The mark is associated with the beast's name and the number of its name, and with access to buying and selling (13:17–18).
 8. Revelation 14:9 explicitly connects receiving the mark with worship of the beast and its image.
-9. Revelation 14:1 places the Lamb and His followers together and describes the Lamb's and Father's names as written on the followers' foreheads.
+9. Revelation 14:1 (KJV) places the Lamb and His followers together and describes the Father's name as written on the followers' foreheads; some critical-text editions include both the Lamb's and the Father's names.
 10. Revelation 14:1 uses a passive construction and does not explicitly name the writer.
 11. The redeemed follow the Lamb (14:4).
 12. The everlasting gospel calls all peoples to fear God, give Him glory, and worship the Creator (14:6–7).
