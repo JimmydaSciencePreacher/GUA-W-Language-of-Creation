@@ -241,3 +241,16 @@ The record examines Genesis 1:1–31; Genesis 2:1–7 and 2:19–20; and John 1:
 **Limits preserved:** The investigation does not claim that no nonhuman witness existed before humanity; does not turn Genesis into a modern scientific chronology; does not treat Genesis 1's wording as identical to every later theological formulation about the Word; and does not infer that every human question is divinely initiated.
 
 **Numbering and continuity:** Investigation 054 remains unchanged. Investigation 055 is now recorded. The next available numbered investigation is 056, with no subject assigned yet. Author → Word → Creation → Witness, the Four-Question Study Method, the seven descriptors, and the Triple Constraint Law remain unchanged.
+
+
+## Current continuation: Investigation 056 — Before the Foundation
+
+**Investigation 056 — Before the Foundation: Christ, Foreknowledge, and the Purpose of God** has been added at `investigations/056-BEFORE-THE-FOUNDATION-CHRIST-FOREKNOWLEDGE-AND-THE-PURPOSE-OF-GOD.md`.
+
+The record examines John 17:5, 24; 1 Peter 1:18–21; Ephesians 1:3–5; and John 1:1–3, 14, with New Testament usage of the Greek verb `proginōskō` as a lexical control.
+
+**Central finding:** John 17:5 and 17:24 directly present the Son as having glory with the Father and being loved by the Father before the world/foundation. John 1:1–3 identifies the Word as existing in the beginning and as the one through whom all things were made. 1 Peter 1:20 describes Christ as foreknown/foreordained before the foundation and manifested in the last times, in the context of His redemptive work. Ephesians 1:4 says believers were chosen in Christ before the foundation; its grammatical subject is “us,” not the beginning of Christ's existence.
+
+The record preserves the difference between these claims and does not treat the passages as interchangeable. It notes that `proginōskō` means know beforehand/foreknow in its lexical core, while contextual implications must be tested rather than decided by etymology alone.
+
+**Numbering and continuity:** Investigation 056 has been added. Investigation 057 is the next available number and remains unassigned. Author → Word → Creation → Witness, the Four-Question Study Method, the seven descriptors, and the Triple Constraint Law remain unchanged.
