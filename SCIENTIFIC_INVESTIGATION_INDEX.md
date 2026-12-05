@@ -81,9 +81,11 @@ This repository begins a new research sequence. No earlier investigation numberi
 
 | [058](investigations/058-WHO-ESTABLISHES-THE-WITNESS-IDENTITY-NAME-AND-STANDING.md) | Who Establishes the Witness? Identity, Name, and Standing | Biblical studies, Hebrew and Greek textual interpretation, Genesis studies, Lukan and Johannine literature, Pauline theology, Revelation studies, biblical theology, Christology, anthropology, epistemology, and philosophy of identity | Initial text-led investigation recorded; examines received identity, the serpent's claim, names recorded in heaven, divine birth, and Christ's confession |
 
+| [061](investigations/061-THE-SERPENTS-CLAIM-AND-THE-AUTHORITY-OF-THE-WITNESS-IDENTITY-WILL-AND-THE-BOOK-OF-LIFE.md) | The Serpent's Claim and the Authority of the Witness: Identity, Will, and the Book of Life | Biblical studies, Hebrew and Greek textual interpretation, Genesis studies, Johannine literature, Revelation studies, theology, philosophy of agency, and epistemology | Initial text-led canonical comparison; tests the proposed relationship between Genesis 3:5, derivative human willing, and names in the Book of Life |
+
 ## Next proposed investigation
 
-Investigation 053 examines the Truth in the Vessel: revelation, parable, reception, and the limits of the Witness. Primary texts: Deuteronomy 29:29; Psalm 78:1–8; Matthew 13:10–17 and 34–35; Mark 4:10–34; John 1:1–18; John 6:44–65; John 14:16–26 and 16:12–15; 1 Corinthians 13:9–12; 2 Corinthians 4:6–7; and 1 John 1:1–3. It will distinguish truth of revelation from completeness of a Witness's comprehension.
+Investigation 062 is proposed to examine Revelation 13–14 alongside Genesis 3:5 and Revelation 3:5. It will trace the text's presentation of authority, worship, allegiance, the beast's mark/name, and the Lamb's name, without assuming in advance that these images are exact opposites or that the Witness self-authors its standing.
 
 ## Indexing standard
 
