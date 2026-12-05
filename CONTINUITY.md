@@ -215,3 +215,16 @@ Investigation 054 examines Newton's *Opticks*, Query 30; Anderson's 1932 positro
 **Central scientific distinction:** electron-positron pairs can arise through more than one physical process. The direct two-photon Breit–Wheeler process, nonlinear multiphoton production in an intense laser field, photon conversion in a nuclear field, strong-field pair creation, and thunderstorm-associated positron production must not be conflated. The investigation classifies each comparison by mechanism, relationship, analogy, or unresolved status and distinguishes observations, measurements, theoretical calculations, mechanisms, and interpretations.
 
 **Repository record:** [Investigation 054](investigations/054-NEWTON-TO-STAR-LIGHT-MATTER-ANTIMATTER-AND-ELECTRON-POSITRON-PAIR-PRODUCTION.md). The investigation is an initial evidence-led record, open to further source verification and review.
+
+
+## Current continuation: Investigation 053 recorded
+
+**Investigation 053 — The Truth in the Vessel: Revelation, Parable, Reception, and the Limits of the Witness** has now been added at `investigations/053-TRUTH-IN-THE-VESSEL-REVELATION-PARABLE-RECEPTION-AND-LIMITS-OF-THE-WITNESS.md`.
+
+The record examines Deuteronomy 29:29; Psalm 78:1–8; Matthew 13:10–17 and 34–35; Mark 4:10–34; John 1:1–18; John 6:44–65; John 14:16–26 and 16:12–15; 1 Corinthians 13:9–12; 2 Corinthians 4:6–7; and 1 John 1:1–3. It also uses Genesis 1, Genesis 3:1–5, and Genesis 22:7–14 as a bounded comparison of creative Word, challenge to a prior Word, and a question that identifies a visible absence before the provision is disclosed.
+
+**Central finding:** A question most directly reveals the questioner's present position and limits, but its content may also point toward a real condition in the subject. A question does not itself determine the truth of the answer or establish the Author's condition. The answer and the evidence must be examined on their own authority and context.
+
+The record distinguishes source statements, textual observations, supported inferences, and unresolved matters. It does not claim that every question is divinely initiated, that every question is a challenge, or that questions reveal only the Witness.
+
+**Numbering and continuity:** Investigation 054 already existed and has not been changed or renumbered. Investigation 053 has now been filled as a separate record. The next available numbered investigation is 055; no subject is assigned yet. The governing relationship Author → Word → Creation → Witness, the Four-Question Study Method, the seven established descriptors, and the Triple Constraint Law remain unchanged.
