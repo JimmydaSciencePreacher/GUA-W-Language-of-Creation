@@ -254,3 +254,16 @@ The record examines John 17:5, 24; 1 Peter 1:18–21; Ephesians 1:3–5; and Joh
 The record preserves the difference between these claims and does not treat the passages as interchangeable. It notes that `proginōskō` means know beforehand/foreknow in its lexical core, while contextual implications must be tested rather than decided by etymology alone.
 
 **Numbering and continuity:** Investigation 056 has been added. Investigation 057 is the next available number and remains unassigned. Author → Word → Creation → Witness, the Four-Question Study Method, the seven descriptors, and the Triple Constraint Law remain unchanged.
+
+
+## Current continuation: Investigation 057 — The Question of the Lamb and the Book of Life
+
+**Investigation 057 — The Question of the Lamb and the Book of Life: Provision, Names, and the Foundation of the World** has been added at `investigations/057-THE-QUESTION-OF-THE-LAMB-AND-THE-BOOK-OF-LIFE-PROVISION-NAMES-AND-THE-FOUNDATION-OF-THE-WORLD.md`.
+
+The record examines Genesis 22:7–14; John 1:29; 1 Peter 1:18–21; Ephesians 1:3–5; Philippians 4:3; Revelation 3:4–5; 13:8; 17:8; 20:12–15; and 21:27. It also preserves a proposed thematic comparison between Genesis 3:5 and Revelation 3:5.
+
+**Central finding:** Isaac asks where the lamb is; Abraham directs him to God's provision; the immediate animal offered instead of Isaac is a ram. The New Testament identifies Jesus as the Lamb and describes Christ as foreordained before the foundation and manifested in history. The book-of-life passages speak of names, the Lamb, and final judgment. Revelation 17:8 is a strong internal parallel supporting the reading that “from the foundation of the world” in Revelation 13:8 modifies the writing of names, though the KJV preserves the traditional attachment to “the Lamb slain” and the Greek construction is recognized as ambiguous.
+
+The Genesis 3:5 / Revelation 3:5 comparison is retained as a thematic mirror for further examination, not claimed as a proven direct literary allusion. The record distinguishes direct textual statements, supported inferences, canonical/typological connections, and unresolved matters.
+
+**Numbering and continuity:** Investigation 057 has been added. Investigation 058 is the next available number and remains unassigned. Author → Word → Creation → Witness, the Four-Question Study Method, the seven descriptors, and the Triple Constraint Law remain unchanged.
