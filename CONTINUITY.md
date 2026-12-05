@@ -325,3 +325,21 @@ The record builds on Investigations 046–049 and 057–060. It examines Genesis
 **Next upstream question:** In Revelation 13–14, who establishes the authority and allegiance associated with the beast's mark/name and the Lamb's name? Examine the text before deciding how these signs relate.
 
 **Numbering and continuity:** Investigation 061 has been added. Investigation 062 is the next available number. Author → Word → Creation → Witness, the Four-Question Study Method, the seven established descriptors, and the Triple Constraint Law remain unchanged.
+
+
+
+## Current continuation: Investigation 062 — Revelation 13–14
+
+**Investigation 062 — Revelation 13–14: The Beast's Authority, the Mark, the Lamb's Name, and the Allegiance of the Witness** has been added at `investigations/062-REVELATION-13-14-BEAST-MARK-NAME-AND-ALLEGIANCE.md`.
+
+The investigation examines Revelation 13–14 in the immediate setting of Revelation 12 and carries forward the distinction established in Investigation 061: **The Witness can choose, but choosing does not make the Witness the Author.**
+
+**Central findings:** Revelation 13 repeatedly describes the first beast's authority as given; Revelation 13:2 explicitly says the dragon gives the beast power, throne, and great authority. The second beast directs worship toward the first beast, uses signs to deceive, and causes the mark to be received. Revelation 13:17 associates the mark with the beast's name and number, while Revelation 14:9 explicitly connects receiving the mark with worship of the beast and its image. In contrast, Revelation 14:1 presents the Lamb with those bearing the Lamb's and the Father's names on their foreheads. Revelation 14:6–7 calls the earth to worship the Creator, and 14:12 describes the saints by patience, keeping God's commandments, and the faith of Jesus.
+
+**Important distinctions preserved:** Revelation 14:1 uses a passive construction and does not explicitly name the writer of the names. The mark, seal, and written names are related images but not one identical Greek term. The exact physical form of the beast's mark, the historical referents of the beasts, and the definitive identification of 666 remain unresolved. The investigation does not identify any contemporary technology or economic system as the mark without independent evidence.
+
+**Working conclusion:** The beast's authority is derivative within the vision; its mark is associated with its name and with worship. The Lamb's and Father's names identify those pictured with the Lamb. The Witness's worship, refusal, endurance, following, and obedience are real and consequential, but do not make the Witness the Author of the authority or identity being borne. The contrast between beastly allegiance and allegiance to the Lamb is strongly supported as a literary and theological contrast, while precise historical applications remain open.
+
+**Next upstream question:** How do Revelation 7, 16–17, 19–20, and 22 develop the distinction among God's seal, the beast's mark, the names borne by the faithful, the false prophet, and the Lamb's book of life?
+
+**Numbering and continuity:** Investigation 062 has been added. Investigation 063 is the next available number. Author → Word → Creation → Witness, the Four-Question Study Method, the seven established descriptors, and the Triple Constraint Law remain unchanged.
