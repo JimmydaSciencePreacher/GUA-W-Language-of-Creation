@@ -83,9 +83,11 @@ This repository begins a new research sequence. No earlier investigation numberi
 
 | [061](investigations/061-THE-SERPENTS-CLAIM-AND-THE-AUTHORITY-OF-THE-WITNESS-IDENTITY-WILL-AND-THE-BOOK-OF-LIFE.md) | The Serpent's Claim and the Authority of the Witness: Identity, Will, and the Book of Life | Biblical studies, Hebrew and Greek textual interpretation, Genesis studies, Johannine literature, Revelation studies, theology, philosophy of agency, and epistemology | Initial text-led canonical comparison; tests the proposed relationship between Genesis 3:5, derivative human willing, and names in the Book of Life |
 
+| [062](investigations/062-REVELATION-13-14-BEAST-MARK-NAME-AND-ALLEGIANCE.md) | Revelation 13–14: The Beast's Authority, the Mark, the Lamb's Name, and the Allegiance of the Witness | Biblical studies, Revelation studies, Greek textual interpretation, Danielic apocalyptic literature, biblical theology, Christology, theology of worship, historical interpretation, and epistemology | Initial text-led investigation; examines delegated authority, worship, deception, the mark/name/number, the Lamb's and Father's names, and the Witness's allegiance |
+
 ## Next proposed investigation
 
-Investigation 062 is proposed to examine Revelation 13–14 alongside Genesis 3:5 and Revelation 3:5. It will trace the text's presentation of authority, worship, allegiance, the beast's mark/name, and the Lamb's name, without assuming in advance that these images are exact opposites or that the Witness self-authors its standing.
+Investigation 063 should follow the unresolved questions from Investigation 062 into Revelation 7, 16–17, 19–20, and 22, especially the seal of God, the beast's mark, the false prophet, the book of life, and the names borne by the servants of God. Preserve the distinctions among seal, mark, name, and book; do not assume they are lexically identical.
 
 ## Indexing standard
 
