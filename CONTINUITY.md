@@ -343,3 +343,14 @@ The investigation examines Revelation 13–14 in the immediate setting of Revela
 **Next upstream question:** How do Revelation 7, 16–17, 19–20, and 22 develop the distinction among God's seal, the beast's mark, the names borne by the faithful, the false prophet, and the Lamb's book of life?
 
 **Numbering and continuity:** Investigation 062 has been added. Investigation 063 is the next available number. Author → Word → Creation → Witness, the Four-Question Study Method, the seven established descriptors, and the Triple Constraint Law remain unchanged.
+
+## Parallel research question carried forward from the Romans 1 video
+
+This question is retained alongside, not in place of, Investigation 063:
+
+**Does the Witness receive its identity before its obedience, and does its obedience reveal the identity it has received?**
+
+The video discussion of Romans 1:1–7 raises this as a question for examination. It is not yet a finding. Any study should distinguish Paul's own calling and apostleship from the calling of the believers addressed in Romans 1:6–7, and should examine the phrase “obedience of faith” in Romans 1:5 without assuming that its grammar alone settles the relationship between grace, identity, and obedience.
+
+**Continuity rule:** This Romans question is a parallel inquiry. It does not change Investigation 063's primary textual sequence or central question concerning God's seal, the beast's mark, the names written on the faithful, and the Lamb's Book of Life.
+
