@@ -295,3 +295,18 @@ The record preserves the distinction between direct textual statements, supporte
 **Next upstream question:** Did Adam and Eve acquire a new ability to recognize reality, or did they acquire a new reference point by which they began judging reality—including themselves? The next examination should begin with Genesis 2:16–17; 3:1–6; and 3:22, carefully distinguishing knowledge of good and evil from authority to establish good and evil.
 
 **Numbering and continuity:** Investigation 059 has been added. Investigation 060 is the next available number and remains unassigned. Author → Word → Creation → Witness, the Four-Question Study Method, the seven established descriptors, and the Triple Constraint Law remain unchanged.
+
+
+## Current continuation: Investigation 060 — To Know Good and Evil
+
+**Investigation 060 — To Know Good and Evil: Command, Discernment, and Acquired Knowledge** has been added at `investigations/060-TO-KNOW-GOOD-AND-EVIL-COMMAND-DISCERNMENT-AND-ACQUIRED-KNOWLEDGE.md`.
+
+The record examines Genesis 2:16–17; Genesis 3:1–7 and 3:22; Deuteronomy 1:39; 2 Samuel 14:17 and 19:31–37; 1 Kings 3:9–12; and Isaiah 7:15–16, with Hebrew lexical and commentary controls.
+
+**Central finding:** Adam had already received God's command distinguishing permitted from prohibited eating before the tree was eaten. Therefore, the knowledge acknowledged in Genesis 3:22 cannot simply mean that Adam first learned that a permitted/forbidden distinction existed. Wider Scriptural uses connect “knowing good and evil” or closely related wording with discernment, evaluation, judgment, developmental capacity, and choice. The exact force of the expression in Genesis remains context-dependent.
+
+**Governing distinction:** Knowing a command, possessing discernment, and having authority to establish the standard are three different questions. The evidence supports keeping them separate. It does not yet prove that Genesis 3 identifies the acquired knowledge itself with an attempt to assume God's authority.
+
+**Next upstream question:** Did the human beings merely acquire the capacity to discern good and evil, or did they act upon a claim that they could determine good and evil independently of the Word they had received? Examine Genesis 3:1–7 clause by clause, preserving the difference between the serpent's claim, the woman's evaluation, the act, the resulting knowledge, and God's acknowledgment.
+
+**Numbering and continuity:** Investigation 060 has been added. Investigation 061 is the next available number and remains unassigned. Author → Word → Creation → Witness, the Four-Question Study Method, the seven established descriptors, and the Triple Constraint Law remain unchanged.
