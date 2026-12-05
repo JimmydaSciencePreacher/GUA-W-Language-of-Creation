@@ -77,6 +77,8 @@ This repository begins a new research sequence. No earlier investigation numberi
 
 | [056](investigations/056-BEFORE-THE-FOUNDATION-CHRIST-FOREKNOWLEDGE-AND-THE-PURPOSE-OF-GOD.md) | Before the Foundation: Christ, Foreknowledge, and the Purpose of God | Biblical studies, New Testament Greek, Johannine literature, Petrine literature, Pauline theology, Christology, biblical theology, textual interpretation, epistemology, and philosophy of origins | Initial text-led investigation recorded; distinguishes Christ's preexistence, foreknowledge/foreordination, and believers chosen in Christ |
 
+| [057](investigations/057-THE-QUESTION-OF-THE-LAMB-AND-THE-BOOK-OF-LIFE-PROVISION-NAMES-AND-THE-FOUNDATION-OF-THE-WORLD.md) | The Question of the Lamb and the Book of Life: Provision, Names, and the Foundation of the World | Biblical studies, Hebrew textual interpretation, New Testament Greek, Johannine and Petrine literature, Pauline theology, Revelation studies, biblical theology, Christology, textual comparison, and epistemology | Initial text-led investigation recorded; examines Isaac's question, God's provision, Christ as Lamb, names in the book of life, and proposed Genesis 3:5 / Revelation 3:5 mirror |
+
 ## Next proposed investigation
 
 Investigation 053 examines the Truth in the Vessel: revelation, parable, reception, and the limits of the Witness. Primary texts: Deuteronomy 29:29; Psalm 78:1–8; Matthew 13:10–17 and 34–35; Mark 4:10–34; John 1:1–18; John 6:44–65; John 14:16–26 and 16:12–15; 1 Corinthians 13:9–12; 2 Corinthians 4:6–7; and 1 John 1:1–3. It will distinguish truth of revelation from completeness of a Witness's comprehension.
