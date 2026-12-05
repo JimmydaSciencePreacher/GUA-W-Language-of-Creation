@@ -310,3 +310,18 @@ The record examines Genesis 2:16–17; Genesis 3:1–7 and 3:22; Deuteronomy 1:3
 **Next upstream question:** Did the human beings merely acquire the capacity to discern good and evil, or did they act upon a claim that they could determine good and evil independently of the Word they had received? Examine Genesis 3:1–7 clause by clause, preserving the difference between the serpent's claim, the woman's evaluation, the act, the resulting knowledge, and God's acknowledgment.
 
 **Numbering and continuity:** Investigation 060 has been added. Investigation 061 is the next available number and remains unassigned. Author → Word → Creation → Witness, the Four-Question Study Method, the seven established descriptors, and the Triple Constraint Law remain unchanged.
+
+
+## Current continuation: Investigation 061 — The Serpent's Claim and the Authority of the Witness
+
+**Investigation 061 — The Serpent's Claim and the Authority of the Witness: Identity, Will, and the Book of Life** has been added at `investigations/061-THE-SERPENTS-CLAIM-AND-THE-AUTHORITY-OF-THE-WITNESS-IDENTITY-WILL-AND-THE-BOOK-OF-LIFE.md`.
+
+The record builds on Investigations 046–049 and 057–060. It examines Genesis 1:26–27; 2:16–17; 3:1–7 and 3:22–24; John 1:12–13; Luke 10:17–20; Revelation 2:17; 3:4–5; 13:8; 17:8; and 21:27.
+
+**Central finding:** The cited texts distinguish the Witness's real acts of receiving, believing, willing, evaluating, and acting from the source of identity, birth, and standing before God. Humanity's identity as created in God's image and God's command both precede the serpent's speech. John 1:12–13 distinguishes receiving and believing from birth of God; Luke 10:20 redirects the disciples from rejoicing in authority exercised through them to rejoicing that their names are written in heaven; Revelation 3:5 presents Christ as the one who promises to confess the overcomer's name.
+
+**Working hypothesis:** The serpent's claim may invite the Witness to move from receiving what the Author establishes to claiming an elevated condition through self-directed taking. The possible Genesis 3:5 / Revelation 3:5 mirror remains thematic, not a proven direct allusion. The record does not equate all doctrines called free will with autonomous self-originating authority, and it does not deny human choice or responsibility.
+
+**Next upstream question:** In Revelation 13–14, who establishes the authority and allegiance associated with the beast's mark/name and the Lamb's name? Examine the text before deciding how these signs relate.
+
+**Numbering and continuity:** Investigation 061 has been added. Investigation 062 is the next available number. Author → Word → Creation → Witness, the Four-Question Study Method, the seven established descriptors, and the Triple Constraint Law remain unchanged.
