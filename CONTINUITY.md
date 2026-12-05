@@ -267,3 +267,16 @@ The record examines Genesis 22:7–14; John 1:29; 1 Peter 1:18–21; Ephesians 1
 The Genesis 3:5 / Revelation 3:5 comparison is retained as a thematic mirror for further examination, not claimed as a proven direct literary allusion. The record distinguishes direct textual statements, supported inferences, canonical/typological connections, and unresolved matters.
 
 **Numbering and continuity:** Investigation 057 has been added. Investigation 058 is the next available number and remains unassigned. Author → Word → Creation → Witness, the Four-Question Study Method, the seven descriptors, and the Triple Constraint Law remain unchanged.
+
+
+## Current continuation: Investigation 058 — Who Establishes the Witness?
+
+**Investigation 058 — Who Establishes the Witness? Identity, Name, and Standing** has been added at `investigations/058-WHO-ESTABLISHES-THE-WITNESS-IDENTITY-NAME-AND-STANDING.md`.
+
+The record examines Genesis 1:26–27; 2:19–23; 3:1–7, 20–24; 5:1–2; Isaiah 43:1; Luke 10:17–20; John 1:12–13; 1 John 3:1–2; Revelation 2:17; 3:4–5; and 21:27.
+
+**Central finding:** Humanity's identity as created in God's image precedes the serpent's claim in Genesis 3:5. Genesis 3:22 acknowledges knowledge of good and evil, but does not say humanity became God or acquired independent divine sovereignty. Luke 10:20 redirects the disciples from rejoicing chiefly in authority exercised through them to rejoicing that their names are recorded in heaven. The Greek verb is perfect passive; the recorder is not explicitly named in the clause, though God is the contextually implied agent. Luke does not literally say “book of life,” so the connection is made through the wider biblical register imagery and cross-references, not by replacing Luke's wording.
+
+John 1:12–13 attributes the birth of God's children to God while retaining the human response of receiving and believing. Revelation 3:5 presents Christ as the one who promises to confess the overcomer's name before the Father. The investigation distinguishes created identity, human naming, names recorded, and Christ's confession rather than treating all uses of “name” as identical.
+
+**Numbering and continuity:** Investigation 058 has been added. Investigation 059 is the next available number and remains unassigned. Author → Word → Creation → Witness, the Four-Question Study Method, the seven descriptors, and the Triple Constraint Law remain unchanged.
