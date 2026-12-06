@@ -409,3 +409,20 @@ This investigation turns the calendar research in Investigations 064–066 into 
 **Next investigation 068:** Build a Scriptural Date Register by extracting exact KJV date statements, month/day/year references, durations, and relative sequences without converting them to modern dates. Classify what each text explicitly states, what must be inferred, and whether the record can independently test a calendar hypothesis.
 
 **Numbering and continuity:** Investigation 067 has been added and indexed. Investigation 068 is the next proposed investigation. The established GUA-W architecture, Four-Question Study Method, seven descriptors, comparison questions, and Triple Constraint Law remain unchanged.
+
+
+## Current continuation: Investigation 068 — The Scriptural Date Register
+
+**Investigation 068 — The Scriptural Date Register: KJV Date Statements and Temporal Relationships** has been added at `investigations/068-THE-SCRIPTURAL-DATE-REGISTER-KJV-DATE-STATEMENTS-AND-TEMPORAL-RELATIONSHIPS.md` and indexed.
+
+This investigation begins the source ledger for the Biblical Time Clock. It records KJV temporal expressions as written—month names and numbers, numbered days, year and regnal references, durations, relative sequences, synchronisms, and seasonal markers—without converting them to Gregorian, Julian, or Julian Day dates.
+
+The initial register includes foundational passages from Genesis, Exodus, Leviticus, Numbers, Deuteronomy, Joshua, Kings, Jeremiah, Ezekiel, Haggai, and Zechariah. It also identifies further extraction targets in the wilderness narratives, monarchy, captivity/restoration records, prophetic books, and New Testament.
+
+**Method safeguards:** Original wording is kept separate from normalized fields; parallel accounts are linked but not merged; explicit statements are distinguished from inference; incomplete year anchors and unresolved counting conventions remain open. The initial list is a working sample, not a claim of exhaustive extraction or completed verse-by-verse audit.
+
+**Central finding:** Scripture supplies temporal testimony in several forms and with different levels of precision. The register preserves that testimony before model-specific conversion. It is source data, not yet a reconstructed calendar.
+
+**Next investigation 069:** Audit selected records in full context: Exodus and wilderness chronology; Kings/Chronicles dates; parallel Jerusalem-fall accounts in Kings and Jeremiah; Ezekiel's captivity-year dating; and regnal dates in Haggai and Zechariah. Establish the event, exact temporal wording, parallel relationships, required epoch, and independent historical anchors before attempting conversion.
+
+**Numbering and continuity:** Investigation 068 has been added and indexed. Investigation 069 is the next proposed investigation. The GUA-W architecture, Four-Question Study Method, seven descriptors, comparison questions, and Triple Constraint Law remain unchanged.
