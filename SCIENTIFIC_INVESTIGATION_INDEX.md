@@ -107,6 +107,8 @@ This repository begins a new research sequence. No earlier investigation numberi
 
 | [075](investigations/075-BUILDING-THE-FIRST-TEST-DATASET-SELECTING-TRANSCRIBING-AND-VALIDATING-SCRIPTURAL-AND-HISTORICAL-DATE-WITNESSES.md) | Building the First Test Dataset: Selecting, Transcribing, and Validating Scriptural and Historical Date Witnesses | Biblical studies, KJV textual study, Assyriology, Babylonian chronology, astronomical diaries, epigraphy, calendrical history, data provenance, database design, software testing, and epistemology | Defines a small source-preserving dataset; registers Haggai, Zechariah, Ezra, Ezekiel, parallel destruction accounts, BM 21946, VAT 4956, and K. 51; classifies dependencies and prevents circular holdout claims |
 
+| [076](investigations/076-TRANSCRIPTION-AUDIT-AND-SOURCE-COLLATION-FROM-KJV-DATE-WORDING-TO-CUNEIFORM-LINES.md) | Transcription Audit and Source Collation: From KJV Date Wording to Cuneiform Lines | Biblical studies, KJV textual study, Assyriology, Babylonian chronology, cuneiform studies, astronomical diaries, Assyrian eponym chronology, epigraphy, data provenance, and epistemology | Audits source-to-transcription boundaries; preserves contextual and variant readings; distinguishes BM 21946, VAT 4956, K. 51, and modern identifications; establishes collation status and prospective holdout safeguards |
+
 ## Next proposed investigation
 
 Investigation 076 should audit and collate the first Scriptural and external source records, verify transcription provenance, and establish a prospective holdout procedure before further model tuning.
