@@ -381,6 +381,14 @@ The investigation follows Investigation 064 by examining Exodus 12–13; Levitic
 
 **Distinctions preserved:** The Torah does not explicitly prescribe a first-crescent observation protocol, a named leap month, or a fixed nineteen-year cycle. Later barley-based intercalation evidence is identified as medieval Karaite practice, not projected backward as proof of Mosaic-era procedure. The present fixed Hebrew calendar is not treated as identical to every biblical-period calendar.
 
-**Next upstream question:** What did the biblical text mean by the month of Abib, and how should the firstfruits and Feast of Weeks count be read from Leviticus 23 and Deuteronomy 16? Examine Exodus 9:31–32; Exodus 13:4; 23:15; 34:18; Leviticus 23:9–22; Deuteronomy 16:1–12; Joshua 5:10–12; and Ruth 1:22; 2:23. Keep the botanical meaning of *aviv*, the agricultural cycle, the calendrical month, and the feast-counting rule distinct until the text establishes their relationship.
+**Investigation 066 — What Is Abib? Grain Development, Firstfruits, and the Feast of Weeks** has been added at `investigations/066-WHAT-IS-ABIB-GRAIN-DEVELOPMENT-FIRSTFRUITS-AND-THE-FEAST-OF-WEEKS.md`.
 
-**Numbering and continuity:** Investigation 065 has been added. Investigation 066 is the next available number. Author → Word → Creation → Witness, the Four-Question Study Method, its two recurring comparison questions, the seven established descriptors, and the Triple Constraint Law remain unchanged.
+The investigation examines Exodus 9:31–32; Exodus 13:4; 23:15; 34:18; Leviticus 23:9–22; Deuteronomy 16:1–12; Joshua 5:10–12; and Ruth 1:22; 2:23. It distinguishes *aviv* as a grain term and month designation, crop development, the firstfruits sheaf, and the count to the Feast of Weeks.
+
+**Central finding:** Scripture uses *aviv* both for barley “in the ear” and in the name of the month associated with Passover. Leviticus 23 anchors the count to the firstfruits sheaf offering; Deuteronomy 16 relates the count to the beginning of grain harvest. The exact barley inspection protocol, any earliest intercalation procedure, and the interpretation of “the morrow after the sabbath” remain unresolved or disputed. The investigation records both major readings of the Sabbath reference rather than treating either as proven.
+
+**Biblical Time Clock consequence:** A crop stage is not itself a lunar month or a calendar date. The clock must preserve the distinction between astronomical cycles, local observations, Scriptural counting rules, agricultural conditions, historical procedures, and explicitly selected calendar hypotheses. It must show the evidence and rule behind every output, and report alternatives when the evidence permits more than one reconstruction.
+
+**Next investigation:** Investigation 067 should define the minimum observations and rules needed for a working Biblical Time Clock, including which calculations can be automated without assuming unresolved calendar rules.
+
+**Numbering and continuity:** Investigation 066 has been added. Investigation 067 is the next proposed investigation. Author → Word → Creation → Witness, the Four-Question Study Method and its comparison questions, the seven established descriptors, and the Triple Constraint Law remain unchanged.
