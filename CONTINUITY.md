@@ -567,3 +567,22 @@ The investigation preserves the Four-Question Study Method, seven established de
 **Next investigation 077:** Build the source dependency graph, distinguishing independent witnesses from copies, editions, translations, composite texts, and dependent accounts; map each chronological claim to its source and assumptions; and define prospective independent testing.
 
 **Numbering and continuity:** Investigation 076 has been added and indexed. Investigation 077 is the next proposed investigation. The established GUA-W architecture and research method remain unchanged.
+
+
+## Current continuation: Investigation 077 — Source Dependency Graph and Independent Chronological Testing
+
+**Investigation 077 — Source Dependency Graph and Independent Chronological Testing** has been added at `investigations/077-SOURCE-DEPENDENCY-GRAPH-AND-INDEPENDENT-CHRONOLOGICAL-TESTING.md` and indexed.
+
+The investigation asks whether apparent agreement among chronological witnesses represents independent testimony or dependence upon a common source, manuscript tradition, edition, translation, composite text, observation, or chronological assumption.
+
+It defines source-graph node types and directed edge types; records the dimensions of independence (physical, textual, observational, editorial, translational, chronological, computational, and interpretive); and requires every dependency edge to have evidence, a locator, a review status, and a confidence classification.
+
+**First dependency findings:** BM 21946 remains one ancient chronicle witness despite multiple editions and catalogues. VAT 4956 remains one ancient diary despite successive publications and modern calculations. K. 51 must be distinguished from the composite Assyrian Eponym Chronicle and the ORACC digital representation adapted from Millard. The KJV date passages are represented through a translation and edition tradition; distinct biblical books are not automatically independent historical attestations. The seventh-year BM 21946 campaign/capture record remains distinct from the later nineteenth-year destruction dates in 2 Kings and Jeremiah.
+
+**Central safeguards:** Document count is not witness count. Independence must be stated at a specified level. A modern calculation is not a second ancient observation. Shared upstream assumptions create dependencies. A record already used in construction or calibration cannot become a blind holdout for that model. If no genuinely independent holdout can be identified, that limitation must be reported rather than weakened.
+
+The investigation preserves Author → Word → Creation → Witness, the Four-Question Study Method, seven established descriptors, both comparison questions, and the Triple Constraint Law. No new GUA-W layer or research method is introduced.
+
+**Next investigation 078:** Identify candidate sources outside the current construction and calibration set; map their dependency closure; define a precise chronological proposition; freeze model versions and acceptance criteria; and determine whether any candidate qualifies as a prospective independent holdout.
+
+**Numbering and continuity:** Investigation 077 has been added and indexed. Investigation 078 is the next proposed investigation. The established GUA-W architecture and research method remain unchanged.
