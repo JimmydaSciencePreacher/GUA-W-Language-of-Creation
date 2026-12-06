@@ -496,3 +496,20 @@ The investigation preserves the Ahab/Qarqar, Jehu/Black Obelisk, Hezekiah/Sennac
 The investigation preserves Author → Word → Creation → Witness; the Four-Question Study Method; the seven established descriptors; both comparison questions; and the Triple Constraint Law. The Biblical Time Clock remains a derivative instrument of the Witness, not a new GUA-W layer.
 
 **Numbering and continuity:** Investigation 072 has been added and indexed. Investigation 073 is the next proposed investigation. The established GUA-W architecture and research method remain unchanged.
+
+
+## Current continuation: Investigation 073 — Auditing Calendar Conversion
+
+**Investigation 073 — Auditing the Calendar Conversion: Month Names, Year Boundaries, Intercalation, and Astronomical Checks** has been added at `investigations/073-AUDITING-THE-CALENDAR-CONVERSION-MONTH-NAMES-YEAR-BOUNDARIES-INTERCALATION-AND-ASTRONOMICAL-CHECKS.md` and indexed.
+
+The investigation preserves source dates separately from converted dates. It examines biblical month names and numbers, Babylonian lunar month beginnings, 29/30-day months, sunset day boundaries, intercalation, spring/autumn year questions, regnal-year boundaries, Persian-period regional calendar practice, astronomical visibility checks, and Julian/Gregorian display conventions.
+
+**Important scholarly qualification added during review:** The history of Babylonian intercalation is not presented as a settled, timeless nineteen-year rule. Sacha Stern's *The Babylonian Calendar* argues that the calendar was never formally fixed and that different cycles were adopted during Achaemenid and Seleucid periods. Other scholarship describes a regular seven-in-nineteen pattern becoming systematically governed in the fifth century BCE, while the exact introduction and earlier practice remain debated. Investigation 073 states that disagreement and requires period-specific documentary evidence rather than assuming a universal fixed cycle.
+
+**Central safeguard:** A conjunction is not a first visible crescent; a lunar month is not a solar year; a calendar year is not automatically a regnal year; a later fixed calendar is not direct evidence for every earlier period; and a modern date must never overwrite the source date.
+
+**Next investigation 074:** Test the Biblical Time Clock as an auditable data model and conversion engine. Preserve original dates, store calendar and regnal rules independently, propagate uncertainty, retain multiple candidate conversions, and validate against independent records.
+
+The investigation preserves Author → Word → Creation → Witness; the Four-Question Study Method; the seven established descriptors; both comparison questions; and the Triple Constraint Law. The Biblical Time Clock remains a derivative instrument of the Witness.
+
+**Numbering and continuity:** Investigation 073 has been added and indexed. Investigation 074 is the next proposed investigation. The established GUA-W architecture and research method remain unchanged.
