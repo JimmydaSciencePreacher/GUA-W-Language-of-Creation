@@ -1,0 +1,55 @@
+{
+  "schema_version": "0.1.0",
+  "witness_id": "elephantine:100280",
+  "object": {
+    "inventory_number": "Pap. Berlin P. 13582",
+    "catalogue_id": "100280",
+    "institution": "Berlin Egyptian Museum and Papyrus Collection",
+    "provenance": "Elephantine, Upper Egypt",
+    "document_type": "receipt",
+    "language": "Early Demotic",
+    "physical_condition": "Right edge broken; beginnings of lines lost for approximately 15 mm; catalogue otherwise describes text as complete."
+  },
+  "source_date": {
+    "regnal_year": 35,
+    "month": null,
+    "month_text": "ı͗bd 4 pr.t",
+    "day": null,
+    "ruler_text": "pr-ꜥꜣ Tꜣrywš"
+  },
+  "transcription": {
+    "exact_wording": "ḥsb.t 35 ı͗bd 4 pr.t n pr-ꜥꜣ Tꜣrywš",
+    "line": "recto, line 1",
+    "status": "published transcription; not independently collated against artifact image",
+    "url": "https://elephantine.smb.museum/objects/object.php?o=100280"
+  },
+  "translation": {
+    "text": "35th regnal year, Phamuti of Pharaoh Dareios",
+    "source": "Elephantine institutional catalogue"
+  },
+  "normalized_date": {
+    "ruler": "Darius I",
+    "regnal_year": 35,
+    "month": "Pharmuthi",
+    "day": null,
+    "normalization_source": "Elephantine institutional catalogue"
+  },
+  "modern_date_metadata": {
+    "interval_start": "487 BCE-07-16",
+    "interval_end": "487 BCE-08-14",
+    "source": "Elephantine institutional catalogue",
+    "not_source_wording": true,
+    "not_independent_test_answer": true
+  },
+  "review": {
+    "catalogue_inspected": true,
+    "published_transcription_inspected": true,
+    "artifact_image_inspected": false,
+    "independent_sign_level_collation": false
+  },
+  "limitations": [
+    "No day number is supplied in the published date expression.",
+    "Catalogue modern-date interval is metadata, not wording on the papyrus.",
+    "Image-level paleographic collation remains pending."
+  ]
+}
