@@ -109,11 +109,15 @@ This repository begins a new research sequence. No earlier investigation numberi
 
 | [076](investigations/076-TRANSCRIPTION-AUDIT-AND-SOURCE-COLLATION-FROM-KJV-DATE-WORDING-TO-CUNEIFORM-LINES.md) | Transcription Audit and Source Collation: From KJV Date Wording to Cuneiform Lines | Biblical studies, KJV textual study, Assyriology, Babylonian chronology, cuneiform studies, astronomical diaries, Assyrian eponym chronology, epigraphy, data provenance, and epistemology | Audits source-to-transcription boundaries; preserves contextual and variant readings; distinguishes BM 21946, VAT 4956, K. 51, and modern identifications; establishes collation status and prospective holdout safeguards |
 
+
+| [077](investigations/077-SOURCE-DEPENDENCY-GRAPH-AND-INDEPENDENT-CHRONOLOGICAL-TESTING.md) | Source Dependency Graph and Independent Chronological Testing | Biblical studies, textual criticism, Assyriology, Babylonian studies, cuneiform studies, historical chronology, astronomy, data provenance, graph modeling, validation, and epistemology | Maps source, edition, transcription, identification, and model dependencies; defines dimensions of independence and prevents double-counting and circular holdout claims |
+
 ## Next proposed investigation
 
-Investigation 076 should audit and collate the first Scriptural and external source records, verify transcription provenance, and establish a prospective holdout procedure before further model tuning.
+**Investigation 078 — Prospective Holdout Selection and Preregistered Chronological Test** should identify candidate source records outside the current construction and calibration set, map their dependency closure, define a precise test proposition, freeze model versions and acceptance criteria, and determine whether any candidate qualifies as independent at the level claimed.
 
-Investigation 075 should build the first small, reviewed test dataset: select, transcribe, cite, and validate Scriptural and historical date witnesses; classify dependencies; and reserve genuine holdout records for independent testing.
+Investigation 077 established the dependency graph and independence classifications. A source already used in model construction or calibration must not be presented as a blind holdout for that model. If no candidate meets the independence criteria, record that result rather than forcing a test.
+
 
 
 ## Indexing standard
