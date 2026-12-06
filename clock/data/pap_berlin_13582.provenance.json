@@ -1,0 +1,218 @@
+{
+  "schema_version": "0.2.0",
+  "graph_id": "elephantine-100280-provenance-v1",
+  "nodes": [
+    {
+      "id": "witness-100280",
+      "type": "witness",
+      "label": "Pap. Berlin P. 13582",
+      "status": "catalogued_source_object",
+      "revision": 1,
+      "source_locator": "https://elephantine.smb.museum/objects/object.php?o=100280",
+      "record": {
+        "catalogue_id": "100280",
+        "institution": "Berlin Egyptian Museum and Papyrus Collection",
+        "provenance": "Elephantine, Upper Egypt",
+        "document_type": "receipt",
+        "language": "Early Demotic",
+        "physical_condition": "Right edge broken; beginnings of lines lost for approximately 15 mm."
+      }
+    },
+    {
+      "id": "date-expression-1",
+      "type": "date_expression",
+      "label": "Regnal year 35, fourth month of Peret; day absent",
+      "status": "published_date_expression",
+      "revision": 1,
+      "record": {
+        "regnal_year": 35,
+        "month_text": "ı͗bd 4 pr.t",
+        "day": null,
+        "ruler_text": "pr-ꜥꜣ Tꜣrywš"
+      }
+    },
+    {
+      "id": "transcription-1",
+      "type": "transcription",
+      "label": "Published transcription, recto line 1",
+      "status": "published_not_image_collated",
+      "revision": 1,
+      "record": {
+        "exact_wording": "ḥsb.t 35 ı͗bd 4 pr.t n pr-ꜥꜣ Tꜣrywš",
+        "line": "recto, line 1",
+        "image_collation": false
+      }
+    },
+    {
+      "id": "translation-1",
+      "type": "translation",
+      "label": "Institutional catalogue translation",
+      "status": "published_translation",
+      "revision": 1,
+      "record": {
+        "text": "35th regnal year, Phamuti of Pharaoh Dareios",
+        "source": "Elephantine institutional catalogue"
+      }
+    },
+    {
+      "id": "normalization-1",
+      "type": "normalization",
+      "label": "Catalogue normalization: Darius I, Pharmuthi",
+      "status": "catalogue_normalization_not_independent",
+      "revision": 1,
+      "record": {
+        "ruler": "Darius I",
+        "regnal_year": 35,
+        "month": "Pharmuthi",
+        "day": null,
+        "authority": "Elephantine institutional catalogue"
+      }
+    },
+    {
+      "id": "identification-1",
+      "type": "historical_identification",
+      "label": "Ruler identification Darius I",
+      "status": "catalogue_identification_pending_independent_review",
+      "revision": 1,
+      "record": {
+        "proposed_identity": "Darius I",
+        "basis": "Institutional catalogue normalization",
+        "alternatives": [],
+        "independently_verified": false
+      }
+    },
+    {
+      "id": "calendar-rule-1",
+      "type": "calendar_rule",
+      "label": "Calendar conversion rule",
+      "status": "unresolved_not_selected",
+      "revision": 1,
+      "record": {
+        "model_id": null,
+        "reason": "No calendar conversion model is selected in implementation 0.2.0."
+      }
+    },
+    {
+      "id": "regnal-rule-1",
+      "type": "regnal_rule",
+      "label": "Regnal-year convention",
+      "status": "unresolved_not_selected",
+      "revision": 1,
+      "record": {
+        "model_id": null,
+        "reason": "No regnal-year convention is selected in implementation 0.2.0."
+      }
+    },
+    {
+      "id": "operation-1",
+      "type": "calculation_operation",
+      "label": "Calendar conversion operation",
+      "status": "not_run",
+      "revision": 1,
+      "record": {
+        "performed": false,
+        "reason": "Required calendar and regnal models are unresolved."
+      }
+    },
+    {
+      "id": "result-1",
+      "type": "result",
+      "label": "No calculated date result",
+      "status": "not_generated",
+      "revision": 1,
+      "record": {
+        "value": null,
+        "precision": "month",
+        "reason": "Source date has no day number; conversion has not been performed."
+      }
+    },
+    {
+      "id": "review-1",
+      "type": "review",
+      "label": "Initial provenance review status",
+      "status": "partial_review",
+      "revision": 1,
+      "record": {
+        "catalogue_record_reviewed": true,
+        "published_transcription_reviewed": true,
+        "artifact_image_collated": false,
+        "independent_historical_review": false,
+        "software_independent_review": false
+      }
+    }
+  ],
+  "edges": [
+    {
+      "id": "e01",
+      "from": "witness-100280",
+      "relation": "contains_date_expression",
+      "to": "date-expression-1"
+    },
+    {
+      "id": "e02",
+      "from": "witness-100280",
+      "relation": "transcribes",
+      "to": "transcription-1",
+      "note": "Published transcription; not independently collated against artifact image."
+    },
+    {
+      "id": "e03",
+      "from": "transcription-1",
+      "relation": "translates",
+      "to": "translation-1"
+    },
+    {
+      "id": "e04",
+      "from": "date-expression-1",
+      "relation": "normalizes",
+      "to": "normalization-1",
+      "note": "Catalogue normalization; not source wording."
+    },
+    {
+      "id": "e05",
+      "from": "normalization-1",
+      "relation": "proposes_identification",
+      "to": "identification-1"
+    },
+    {
+      "id": "e06",
+      "from": "normalization-1",
+      "relation": "candidate_calendar_rule",
+      "to": "calendar-rule-1"
+    },
+    {
+      "id": "e07",
+      "from": "normalization-1",
+      "relation": "candidate_regnal_rule",
+      "to": "regnal-rule-1"
+    },
+    {
+      "id": "e08",
+      "from": "calendar-rule-1",
+      "relation": "used_by",
+      "to": "operation-1",
+      "note": "Not executed because rule remains unresolved."
+    },
+    {
+      "id": "e09",
+      "from": "regnal-rule-1",
+      "relation": "used_by",
+      "to": "operation-1",
+      "note": "Not executed because rule remains unresolved."
+    },
+    {
+      "id": "e10",
+      "from": "operation-1",
+      "relation": "produces",
+      "to": "result-1",
+      "note": "Declared output slot only; no result generated."
+    },
+    {
+      "id": "e11",
+      "from": "review-1",
+      "relation": "reviewed_by",
+      "to": "witness-100280",
+      "note": "Review record describes current review state; not a claim of independent approval."
+    }
+  ]
+}
