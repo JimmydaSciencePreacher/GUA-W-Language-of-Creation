@@ -122,11 +122,15 @@ This repository begins a new research sequence. No earlier investigation numberi
 
 | [081](investigations/081-SCHEMA-AND-PROVENANCE-GRAPH-TYPED-RECORDS-AND-TRACEABLE-RELATIONSHIPS.md) | Schema and Provenance Graph: Typed Records and Traceable Relationships | Software engineering, data architecture, archival science, textual criticism, chronology, provenance research, and reproducible science | Adds typed provenance schema, graph validator, P. Berlin P. 13582 graph fixture, five graph tests, and GitHub Actions workflow; all ten repository tests passed in hosted run #1; historical validation pending |
 
+| [082](investigations/082-SEMANTIC-PROVENANCE-VALIDATION-AND-DEPENDENCY-CLOSURE.md) | Semantic Provenance Validation and Dependency Closure | Software engineering, graph theory, data architecture, archival science, provenance research, formal validation, and epistemology | Investigation specification added; semantic validator and tests not yet implemented |
+
 ## Next proposed investigation
 
-**Investigation 082 — Semantic Provenance Validation and Dependency Closure** should add relation-specific node-type constraints, required upstream paths, cycle policy, dependency closure, immutable revision history, and operation-input manifests. It should test whether a proposed result can be traced all the way back to source witnesses and identify every unresolved or disputed dependency on that path.
+**Investigation 082 — Semantic Provenance Validation and Dependency Closure** has been added as a written investigation specification. It defines relation-specific node-type constraints, required upstream paths, cycle policy, dependency closure, operation-input manifests, status propagation, and a test plan. The semantic validator and its tests remain unimplemented; no test pass is claimed.
 
-Investigation 081 established the first typed graph and structural validator. Investigation 082 should test semantic correctness and complete lineage before any date calculation is attempted.
+Investigation 081 established the first typed graph and structural validator. Investigation 082 specifies how semantic correctness and complete lineage are to be examined before any date calculation is attempted.
+
+**Next proposed investigation 083 — Independent Witness Collation and Conflict Preservation** should establish how competing readings, variants, damaged signs, editorial restorations, and conflicting catalogue statements are represented and compared without overwriting source records or prematurely selecting a preferred reading.
 
 
 
