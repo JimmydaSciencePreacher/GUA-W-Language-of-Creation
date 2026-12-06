@@ -462,3 +462,20 @@ The investigation preserves Author → Word → Creation → Witness; the Four-Q
 **Next investigation 071:** Audit the regnal-year engine: accession and non-accession systems, calendar-year boundaries, co-regencies, and the evidence for each convention in the relevant kingdoms.
 
 **Numbering and continuity:** Investigation 070 has been added and indexed. Investigation 071 is the next proposed investigation. The established GUA-W architecture and research method remain unchanged.
+
+
+## Current continuation: Investigation 071 — Auditing the Regnal-Year Engine
+
+**Investigation 071 — Auditing the Regnal-Year Engine: Accession, Non-Accession, Co-Regencies, and Year Boundaries** has been added at `investigations/071-AUDITING-THE-REGNAL-YEAR-ENGINE-ACCESSION-NON-ACCESSION-CO-REGENCIES-AND-YEAR-BOUNDARIES.md` and indexed.
+
+The investigation separates six variables that must not be collapsed: accession treatment, year boundary, calendar identity, co-regency, numerical meaning (ordinal year versus elapsed duration), and textual witness. It applies these distinctions to Israel/Judah synchronisms in Kings, the seventh/eighth-year difference in the Jehoiachin records, and the internal Darius-year sequence in Haggai, Zechariah, and Ezra.
+
+**Central finding:** Accession-year reckoning and a Nisan/Tishri year boundary are separate variables. A co-regency is a historical claim requiring evidence, not a universal adjustment. A regnal ordinal is not an elapsed duration. A model must explain the complete synchronism network and remain capable of failure.
+
+**Safeguard:** The seventh-year/eighth-year difference between 2 Kings 24:12, Jeremiah 52:28, and Babylonian Chronicle 5 remains unresolved. No single accession rule, boundary, or event distinction is selected without evidence. Candidate models are to be compared against records not used to construct them.
+
+The investigation preserves Author → Word → Creation → Witness; the Four-Question Study Method; the seven established descriptors; both comparison questions; and the Triple Constraint Law. The Biblical Time Clock remains a derivative instrument of the Witness, not a new GUA-W layer.
+
+**Next investigation 072:** Test the synchronism network across Israel, Judah, Babylon, Assyria, and Persia. Connect records only where direct or defensible inferred relationships exist; preserve missing links and test the network without silently changing regnal conventions.
+
+**Numbering and continuity:** Investigation 071 has been added and indexed. Investigation 072 is the next proposed investigation. The established GUA-W architecture and research method remain unchanged.
