@@ -479,3 +479,20 @@ The investigation preserves Author → Word → Creation → Witness; the Four-Q
 **Next investigation 072:** Test the synchronism network across Israel, Judah, Babylon, Assyria, and Persia. Connect records only where direct or defensible inferred relationships exist; preserve missing links and test the network without silently changing regnal conventions.
 
 **Numbering and continuity:** Investigation 071 has been added and indexed. Investigation 072 is the next proposed investigation. The established GUA-W architecture and research method remain unchanged.
+
+
+## Current continuation: Investigation 072 — Testing the Synchronism Network
+
+**Investigation 072 — Testing the Synchronism Network: Israel, Judah, Babylon, Assyria, and Persia as Interlocking Chronological Records** has been added at `investigations/072-TESTING-THE-SYNCHRONISM-NETWORK-ISRAEL-JUDAH-BABYLON-ASSYRIA-AND-PERSIA.md` and indexed.
+
+The investigation maps chronological nodes and edges across five regions: Israel, Judah, Assyria, Babylon, and Persia. It classifies direct Scriptural synchronisms, parallel event accounts, ruler identifications, event-sequence relations, astronomical anchors, administrative-date relations, model-dependent connections, and analogies.
+
+**Central safeguard:** A secure node does not make every attached edge secure. A ruler identification does not automatically establish an absolute date. An independently dated anchor does not automatically date every record connected to it. Every edge must show its source, type, assumptions, reach, and whether it was used to construct the model or held out for testing.
+
+The investigation preserves the Ahab/Qarqar, Jehu/Black Obelisk, Hezekiah/Sennacherib, Jehoiachin/BM 21946, Bur-Sagale/eponym, Babylon-to-Persia, and Darius-period connections, while stating the limits of each. It explicitly cautions that the Cyrus Cylinder does not name Judah or Jerusalem and is not direct attestation of the specific decree in Ezra 1. The seventh/eighth-year difference in the Jehoiachin records remains visible.
+
+**Next investigation 073:** Audit calendar conversion: month systems, lunar months, intercalation, year boundaries, and astronomical checks. Preserve original source dates and expose every conversion input and rule.
+
+The investigation preserves Author → Word → Creation → Witness; the Four-Question Study Method; the seven established descriptors; both comparison questions; and the Triple Constraint Law. The Biblical Time Clock remains a derivative instrument of the Witness, not a new GUA-W layer.
+
+**Numbering and continuity:** Investigation 072 has been added and indexed. Investigation 073 is the next proposed investigation. The established GUA-W architecture and research method remain unchanged.
