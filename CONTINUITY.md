@@ -426,3 +426,20 @@ The initial register includes foundational passages from Genesis, Exodus, Leviti
 **Next investigation 069:** Audit selected records in full context: Exodus and wilderness chronology; Kings/Chronicles dates; parallel Jerusalem-fall accounts in Kings and Jeremiah; Ezekiel's captivity-year dating; and regnal dates in Haggai and Zechariah. Establish the event, exact temporal wording, parallel relationships, required epoch, and independent historical anchors before attempting conversion.
 
 **Numbering and continuity:** Investigation 068 has been added and indexed. Investigation 069 is the next proposed investigation. The GUA-W architecture, Four-Question Study Method, seven descriptors, comparison questions, and Triple Constraint Law remain unchanged.
+
+
+## Current continuation: Investigation 069 — Auditing the Register
+
+**Investigation 069 — Auditing the Register: Parallel Dates, Regnal Years, and Chronological Anchors** has been added at `investigations/069-AUDITING-THE-REGISTER-PARALLEL-DATES-REGNAL-YEARS-AND-CHRONOLOGICAL-ANCHORS.md` and indexed.
+
+The investigation audits selected records from Exodus and the wilderness chronology; Kings and Chronicles; the parallel Jerusalem-fall accounts in Kings and Jeremiah; Ezekiel's captivity-year dates; and Haggai and Zechariah's dates in Darius's reign.
+
+**Central finding:** Many chronological relationships can be established from the Scriptural record before external calendar conversion. These include month/day/year sequences, explicit regnal synchronisms, parallel siege dates, and the distinction between an event and a later report of that event. Such internal relationships do not, by themselves, establish absolute historical years.
+
+**Important corrections and safeguards:** The siege-start date and the fourth-month breach date agree across the examined Kings/Jeremiah passages. The fifth-month destruction accounts retain a seventh-day/tenth-day difference (2 Kings 25:8; Jeremiah 52:12), which remains unresolved rather than being harmonized by assumption. Zechariah 1:7 explicitly gives the twenty-fourth day of the eleventh month (Sebat); this detail is now stated correctly in the audit. Haggai, Zechariah, and Ezra provide internal regnal sequence references in Darius's reign, while absolute placement requires an independently supported historical anchor.
+
+**Method:** Record first; relate second; anchor independently; convert last. No Gregorian, Julian, or Julian Day conversion was performed. The investigation preserves Author → Word → Creation → Witness, the Four-Question Study Method, the seven established descriptors, the comparison questions, and the Triple Constraint Law. The Biblical Time Clock remains a derivative instrument of the Witness, not a new GUA-W layer.
+
+**Next investigation 070:** Test candidate independent historical evidence and regnal-year conventions. Distinguish the identification of a ruler from the independent dating of that ruler's reign, and do not use a calendar model to validate evidence that was used to construct that model.
+
+**Numbering and continuity:** Investigation 069 has been added and indexed. Investigation 070 is the next proposed investigation. The established GUA-W architecture and research method remain unchanged.
