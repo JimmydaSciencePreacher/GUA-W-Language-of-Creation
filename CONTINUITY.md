@@ -669,3 +669,18 @@ The established Author → Word → Creation → Witness order, Four-Question St
 ### Investigation 081 verification addendum
 
 GitHub Actions workflow **Clock tests**, run **#1**, completed with conclusion **success** on Python **3.12.16**. The executed command was `python -m unittest discover -s tests -v`. The log records **10 tests run, 10 passed**: five clock evidence tests and five provenance graph tests. This confirms the current test suite ran successfully in the hosted environment. It does not establish historical correctness, independently collate the papyrus image, or validate a calendar conversion. Workflow run ID: `47711555447`.
+
+
+## Current continuation: Investigation 083 — Independent Witness Collation and Conflict Preservation
+
+**Investigation 083 — Independent Witness Collation and Conflict Preservation** has been added as a written investigation specification.
+
+It defines source-preserving distinctions among physical witnesses, facsimiles/images, observations, readings, transcriptions, translations, normalizations, alignments, variants, restorations, and adjudications. It requires independence to be established through provenance rather than presumed from different authors or record counts. It specifies conflict-preserving collation reports, append-only revision history, and tests for damage, lacunae, uncertain alignment, shared dependencies, and unresolved disagreements.
+
+**Schema status:** Investigation 083 proposes candidate record types (facsimile, observation, reading, alignment, variant, adjudication) and relationship concepts as a future schema extension. These have not yet been implemented in the Investigation 081 schema or validator.
+
+**Demonstration boundary:** No independent artifact collation of Pap. Berlin P. 13582 is claimed. The published transcription remains distinct from a direct image-based reading; no alternate reading is invented, and no date conversion or historical conclusion is added.
+
+**Next investigation 084:** Uncertainty Representation and Propagation Without Premature Resolution.
+
+The established Author → Word → Creation → Witness order, Four-Question Study Method, seven descriptors, two comparison questions, and Triple Constraint Law remain unchanged.
