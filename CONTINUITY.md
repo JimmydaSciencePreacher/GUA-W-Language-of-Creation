@@ -369,3 +369,18 @@ The investigation begins with Genesis 1:14–18 (KJV), examines the Hebrew terms
 **Next upstream question:** How did Israel recognize the beginning of months and determine the appointed times of the LORD's feasts? The next examination should begin with Exodus 12:1–2; Leviticus 23; Numbers 10:10; Numbers 28–29; Deuteronomy 16; Psalm 81:3; and relevant historical evidence. Distinguish Scriptural instructions, historical observation and calculation, and later calendar development.
 
 **Numbering and continuity:** Investigation 064 has been added and indexed. Investigation 065 is the next available number. Author → Word → Creation → Witness, the Four-Question Study Method, the seven established descriptors, and the Triple Constraint Law remain unchanged.
+
+
+## Current continuation: Investigation 065 — Israel's Months and the Appointed Feasts
+
+**Investigation 065 — Israel's Months and the Appointed Feasts: Observation, Calculation, and Seasons** has been added at `investigations/065-ISRAELS-MONTHS-AND-THE-APPOINTED-FEASTS-OBSERVATION-CALCULATION-AND-SEASONS.md`.
+
+The investigation follows Investigation 064 by examining Exodus 12–13; Leviticus 23; Numbers 10 and 28–29; Deuteronomy 16; Psalm 81:3; and other passages concerning new moons and month beginnings. It compares these Scriptural instructions with the astronomical difference between lunar months and the solar year, and with historical evidence for Jewish calendar practice in specified periods.
+
+**Central finding:** Scripture establishes a first month for Israel, associates it with Abib and Passover, recognizes month beginnings, and assigns feast dates within the months. Astronomy establishes that twelve lunar months are about 10.875 days shorter than the tropical year, so a lunar calendar that remains seasonally aligned requires periodic adjustment. Historical sources document crescent observation, calendar diversity, and gradual development toward fixed calculation. Those later sources do not establish the exact calendar procedure used in every earlier biblical period.
+
+**Distinctions preserved:** The Torah does not explicitly prescribe a first-crescent observation protocol, a named leap month, or a fixed nineteen-year cycle. Later barley-based intercalation evidence is identified as medieval Karaite practice, not projected backward as proof of Mosaic-era procedure. The present fixed Hebrew calendar is not treated as identical to every biblical-period calendar.
+
+**Next upstream question:** What did the biblical text mean by the month of Abib, and how should the firstfruits and Feast of Weeks count be read from Leviticus 23 and Deuteronomy 16? Examine Exodus 9:31–32; Exodus 13:4; 23:15; 34:18; Leviticus 23:9–22; Deuteronomy 16:1–12; Joshua 5:10–12; and Ruth 1:22; 2:23. Keep the botanical meaning of *aviv*, the agricultural cycle, the calendrical month, and the feast-counting rule distinct until the text establishes their relationship.
+
+**Numbering and continuity:** Investigation 065 has been added. Investigation 066 is the next available number. Author → Word → Creation → Witness, the Four-Question Study Method, its two recurring comparison questions, the seven established descriptors, and the Triple Constraint Law remain unchanged.
