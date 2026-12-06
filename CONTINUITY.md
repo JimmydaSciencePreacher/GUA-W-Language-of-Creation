@@ -624,3 +624,20 @@ The investigation preserves Author → Word → Creation → Witness, the Four-Q
 **Next investigation 080:** Implement the clock from the frozen written specification: source-preserving data schema, distinct calendar and regnal configurations, transparent conversion pipeline, uncertainty branches, automated tests, and reproducible execution instructions. Do not claim a completed clock until code runs and its exact version and test report are recorded.
 
 **Numbering and continuity:** Investigation 079 has been added and indexed. Investigation 080 is the next proposed investigation. The established GUA-W architecture and research method remain unchanged.
+
+
+## Current continuation: Investigation 080 — Clock Implementation
+
+**Investigation 080 — Clock Implementation: From Frozen Specification to Executable, Testable System** has begun. The first executable milestone is committed under `clock/`, with unit tests under `tests/`.
+
+**Initial implementation:** `clock/gua_w_clock.py` provides a source-preserving evidence core. It validates supplied date components, keeps source-date fields separate from normalized fields, reports supported precision, and explicitly reports that no conversion was performed. The fixture `clock/data/pap_berlin_13582.json` records the published P. Berlin P. 13582 date expression, translation, catalogue normalization, modern-date metadata, and review limitations as distinct fields.
+
+**Initial test coverage:** Five unit tests cover month-level rather than exact-day precision for P. Berlin P. 13582, separation of source month wording from normalized month, explicit no-conversion status, rejection of an invalid day value, and day precision for a day-bearing test input. These tests were run in a local Python test harness: five tests ran and all five passed. Repository-hosted continuous integration and independent review have not yet been configured.
+
+**Scope boundary:** This is an initial executable evidence core, not a completed Biblical Time Clock and not a calendar conversion engine. No Julian/Gregorian date is calculated. No historical ruler identification or calendar rule is inferred by the code. Version 0.1.0 identifies the initial evidence core only.
+
+The established Author → Word → Creation → Witness order, Four-Question Study Method, seven descriptors, two comparison questions, and Triple Constraint Law remain unchanged. The clock is being built as an instrument that preserves the Witness rather than overwriting it.
+
+**Next investigation 081:** Schema and Provenance Graph — Typed Records for Witness, Date Expression, Identification, Calendar Rule, Regnal Rule, and Operation Log.
+
+**Numbering and continuity:** Investigation 080 has begun and is documented. Investigation 081 is the next proposed investigation. The established GUA-W architecture and research method remain unchanged.
