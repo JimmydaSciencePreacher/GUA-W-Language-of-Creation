@@ -660,3 +660,8 @@ The established Author → Word → Creation → Witness order, Four-Question St
 **Next investigation 082:** Semantic Provenance Validation and Dependency Closure.
 
 The established Author → Word → Creation → Witness order, Four-Question Study Method, seven descriptors, two comparison questions, and Triple Constraint Law remain unchanged. Investigation 081 adds data architecture, not a new GUA-W layer or research method.
+
+
+### Investigation 081 verification addendum
+
+GitHub Actions workflow **Clock tests**, run **#1**, completed with conclusion **success** on Python **3.12.16**. The executed command was `python -m unittest discover -s tests -v`. The log records **10 tests run, 10 passed**: five clock evidence tests and five provenance graph tests. This confirms the current test suite ran successfully in the hosted environment. It does not establish historical correctness, independently collate the papyrus image, or validate a calendar conversion. Workflow run ID: `47711555447`.
