@@ -17,3 +17,13 @@ The common language is an **investigative grammar for comparison, not a claim of
 AI, when working in this repository, may write research records here as research proceeds. Write permission is limited to this repository and remains subject to the project's stated scope and GUA-W distinctions. The other GUA-W research libraries remain read-only.
 
 **The common language supports comparison. The evidence determines what may be compared. Distinct mechanisms remain distinct.**
+
+
+## Biblical Time Clock implementation
+
+- [Clock implementation notes](clock/README.md) — current executable scope and test instructions.
+- [Source-preserving core](clock/gua_w_clock.py) — initial validation and precision assessment.
+- [P. Berlin P. 13582 fixture](clock/data/pap_berlin_13582.json) — source wording, translation, catalogue normalization, and limitations kept separate.
+- [Clock unit tests](tests/test_clock_evidence.py) — initial evidence-preservation tests.
+
+The current implementation is an evidence-preserving core only. It does not yet perform historical calendar conversion.
