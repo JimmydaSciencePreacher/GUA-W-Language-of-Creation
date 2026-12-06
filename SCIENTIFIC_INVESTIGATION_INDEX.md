@@ -87,10 +87,13 @@ This repository begins a new research sequence. No earlier investigation numberi
 | [064](investigations/064-THE-SIGNS-AND-SEASONS-GENESIS-1-14-18.md) | The Signs and Seasons: Genesis 1:14–18 | Biblical studies, Hebrew textual interpretation, astronomy, calendrical history, epistemology, and AI evaluation | Initial text-led and evidence-led investigation; distinguishes signs, appointed times, astronomical cycles, and the limits of the Witness |
 | [065](investigations/065-ISRAELS-MONTHS-AND-THE-APPOINTED-FEASTS-OBSERVATION-CALCULATION-AND-SEASONS.md) | Israel's Months and the Appointed Feasts: Observation, Calculation, and Seasons | Biblical studies, Hebrew textual interpretation, ancient calendar history, astronomy, agricultural history, and epistemology | Initial text-led and historical investigation; distinguishes biblical instructions, astronomical requirements, and later calendar practices |
 
+| [066](investigations/066-WHAT-IS-ABIB-GRAIN-DEVELOPMENT-FIRSTFRUITS-AND-THE-FEAST-OF-WEEKS.md) | What Is Abib? Grain Development, Firstfruits, and the Feast of Weeks | Biblical studies, Biblical Hebrew, agricultural history, crop development, ancient calendar history, astronomy, and epistemology | Initial text-led and evidence-led investigation; distinguishes the grain term, month designation, harvest, firstfruits, and disputed count rules |
+
 
 ## Next proposed investigation
 
-Investigation 066 should continue the unresolved question from Investigation 065: what did the biblical text mean by the month of Abib, and how should the firstfruits and Feast of Weeks count be read from Leviticus 23 and Deuteronomy 16? Begin with Exodus 9:31–32; Exodus 13:4; 23:15; 34:18; Leviticus 23:9–22; Deuteronomy 16:1–12; Joshua 5:10–12; and Ruth 1:22; 2:23. Keep the botanical meaning of *aviv*, the agricultural cycle, the calendrical month, and the feast-counting rule distinct until the text establishes their relationship.
+Investigation 067 should begin the reconstruction of the Biblical Time Clock's rules and data layers. Determine the minimum set of independent observations and explicit rules required to calculate a biblical date, and identify which calculations can be automated without assuming an unresolved calendar rule. Keep astronomical, Scriptural, agricultural, historical, and rule/hypothesis layers distinct. The clock should report its date, underlying rule, source evidence, location, uncertainty, and alternative result when models differ.
+
 
 ## Indexing standard
 
