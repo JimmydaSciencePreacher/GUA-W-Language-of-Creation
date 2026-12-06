@@ -586,3 +586,22 @@ The investigation preserves Author → Word → Creation → Witness, the Four-Q
 **Next investigation 078:** Identify candidate sources outside the current construction and calibration set; map their dependency closure; define a precise chronological proposition; freeze model versions and acceptance criteria; and determine whether any candidate qualifies as a prospective independent holdout.
 
 **Numbering and continuity:** Investigation 077 has been added and indexed. Investigation 078 is the next proposed investigation. The established GUA-W architecture and research method remain unchanged.
+
+
+## Current continuation: Investigation 078 — Prospective Holdout Selection and Preregistered Chronological Test
+
+**Investigation 078 — Prospective Holdout Selection and Preregistered Chronological Test** has been added at `investigations/078-PROSPECTIVE-HOLDOUT-SELECTION-AND-PREREGISTERED-CHRONOLOGICAL-TEST.md` and indexed.
+
+The investigation asks whether the Biblical Time Clock's frozen chronological rules can be tested against a source not used to construct or tune those rules. It distinguishes blind holdouts, sealed prospective tests, known prospective tests, development comparisons, and historical comparisons.
+
+**Leading candidate:** Pap. Berlin P. 13582 (Elephantine dataset 100280), a Demotic receipt whose published date formula names Darius, regnal year 35, and Pharmuthi, but supplies no day number. It is a strong candidate for a limited regnal-year/month-level source-preservation test, not an exact-day test or an independent absolute-date proof. The institutional catalogue's modern date interval is metadata, not wording on the papyrus.
+
+**Additional day-bearing candidates:** Pap. Berlin P. 13572 (dataset 100290; catalogue assigns Darius I year 30, Mecheir 15) and P. Berlin P. 13536 (dataset 100420; catalogue assigns Darius I year 24, Phamenoth 6). In both cases the catalogue describes the dating as internal without the ruler's name. Their ruler identifications and source readings require independent collation before admission. P. Berlin P. 13489 / TAD B.5.1 and München Loeb 1 remain pending source-level review; the latter has a month discrepancy between catalogue and secondary discussion.
+
+**Central safeguard:** Elephantine documents are physically and documentarily distinct from the initial Babylonian and Assyrian artifacts, but their absolute dating still depends in part on Persian regnal chronology. Independence must be stated by dimension. No test result is claimed because the executable clock model, parameter manifest, source collation, and independent review are not yet frozen.
+
+The investigation preserves Author → Word → Creation → Witness, the Four-Question Study Method, seven descriptors, two comparison questions, and the Triple Constraint Law. No new GUA-W layer or research method is introduced.
+
+**Next investigation 079:** Complete source collation, reconcile the outstanding date-reading issues, freeze the actual clock implementation and parameters, and arrange independent review before executing Test 078-A.
+
+**Numbering and continuity:** Investigation 078 has been added and indexed. Investigation 079 is the next proposed investigation. The established GUA-W architecture and research method remain unchanged.
