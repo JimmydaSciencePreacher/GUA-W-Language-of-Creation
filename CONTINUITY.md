@@ -548,3 +548,22 @@ The investigation preserves the Four-Question Study Method, seven established de
 **Next investigation 076:** Audit and collate the first source records: freeze the KJV edition, verify Scriptural date transcriptions and contextual fields, collate BM 21946 against its published edition and artifact images, collate selected VAT 4956 entries against Sachs and Hunger, collate K. 51 against Millard and ORACC, record review and corrections, and establish a prospective holdout procedure before further model tuning.
 
 **Numbering and continuity:** Investigation 075 has been added and indexed. Investigation 076 is the next investigation. The established GUA-W architecture and research method remain unchanged.
+
+
+## Current continuation: Investigation 076 — Transcription Audit and Source Collation
+
+**Investigation 076 — Transcription Audit and Source Collation: From KJV Date Wording to Cuneiform Lines** has been added at `investigations/076-TRANSCRIPTION-AUDIT-AND-SOURCE-COLLATION-FROM-KJV-DATE-WORDING-TO-CUNEIFORM-LINES.md` and indexed.
+
+The investigation moves from the first-dataset specification to an explicit source-audit protocol. It separates the source witness, its published representation, the transcription or reading, and later identification or conversion. It designates the Oxford 1769 Blayney KJV edition as the reference edition for a future collation pass, while correctly marking the exact-copy verification as pending.
+
+**Scriptural audit:** Haggai, Zechariah, Ezra, and Ezekiel date expressions are registered with explicit/contextual distinctions. Haggai 2:20 does not repeat the month; Ezekiel 1:1–2 preserves two year expressions; 2 Kings 25:8 and Jeremiah 52:12 retain their seventh-day/tenth-day difference without harmonization.
+
+**External-source audit:** BM 21946 is correctly classified as a seventh-year Nebuchadnezzar campaign/capture witness, not a parallel account of the later nineteenth-year destruction date. VAT 4956 is registered as a year-37 astronomical diary, with damaged readings and editorial corrections kept separate from tablet wording. K. 51 is distinguished from the composite Assyrian Eponym Chronicle; the Bur-Sagale eclipse entry and its modern 763 BCE alignment remain separate records.
+
+**Evidence status:** Published representations and catalogue records have been located, but this investigation does not claim artifact-level collation or independent sign-by-sign review. It records those tasks as pending. It also establishes that previously discussed records cannot now be presented as blind holdouts for the existing model; a genuine holdout must be selected prospectively after rules and acceptance criteria are frozen.
+
+The investigation preserves the Four-Question Study Method, seven established descriptors, both comparison questions, Triple Constraint Law, and **Author → Word → Creation → Witness**. No new GUA-W layer or research method is introduced.
+
+**Next investigation 077:** Build the source dependency graph, distinguishing independent witnesses from copies, editions, translations, composite texts, and dependent accounts; map each chronological claim to its source and assumptions; and define prospective independent testing.
+
+**Numbering and continuity:** Investigation 076 has been added and indexed. Investigation 077 is the next proposed investigation. The established GUA-W architecture and research method remain unchanged.
