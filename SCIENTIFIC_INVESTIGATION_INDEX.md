@@ -95,9 +95,11 @@ This repository begins a new research sequence. No earlier investigation numberi
 | [068](investigations/068-THE-SCRIPTURAL-DATE-REGISTER-KJV-DATE-STATEMENTS-AND-TEMPORAL-RELATIONSHIPS.md) | The Scriptural Date Register: KJV Date Statements and Temporal Relationships | Biblical studies, KJV textual study, biblical chronology, calendrical history, historical chronology, data modeling, and epistemology | Initial register; preserves KJV month/day/year statements, durations, sequences, synchronisms, and uncertainty without modern-date conversion |
 | [069](investigations/069-AUDITING-THE-REGISTER-PARALLEL-DATES-REGNAL-YEARS-AND-CHRONOLOGICAL-ANCHORS.md) | Auditing the Register: Parallel Dates, Regnal Years, and Chronological Anchors | Biblical studies, KJV textual study, biblical chronology, ancient Near Eastern chronology, historical chronology, calendrical history, data modeling, and epistemology | Audits internal Scriptural sequences, regnal synchronisms, parallel Jerusalem-fall dates, Ezekiel's captivity years, and Darius-era dates without modern-date conversion |
 
+| [070](investigations/070-TESTING-THE-ANCHORS-INDEPENDENT-HISTORICAL-EVIDENCE-AND-REGNAL-YEAR-CONVENTIONS.md) | Testing the Anchors: Independent Historical Evidence and Regnal-Year Conventions | Biblical studies, Assyriology, Babylonian chronology, ancient Near Eastern history, astronomy, calendrical history, archaeology, mathematics, data provenance, and epistemology | Tests candidate Babylonian and Assyrian anchors, astronomical dating, primary artifacts, and biblical synchronisms while preserving uncertainty and anti-circularity controls |
+
 ## Next proposed investigation
 
-Investigation 070 should test candidate independent historical anchors and documented regnal-year conventions. It should distinguish the identification of a ruler from the independent dating of that ruler's reign, and preserve model-dependent absolute dates as unresolved until their evidence is audited.
+Investigation 071 should audit the regnal-year engine: accession and non-accession systems, year boundaries, co-regencies, and the evidence for each convention in the relevant kingdoms. The rules must be tested against the complete synchronism record rather than selected to produce a preferred date.
 
 
 ## Indexing standard
