@@ -99,9 +99,11 @@ This repository begins a new research sequence. No earlier investigation numberi
 
 | [071](investigations/071-AUDITING-THE-REGNAL-YEAR-ENGINE-ACCESSION-NON-ACCESSION-CO-REGENCIES-AND-YEAR-BOUNDARIES.md) | Auditing the Regnal-Year Engine: Accession, Non-Accession, Co-Regencies, and Year Boundaries | Biblical studies, KJV textual study, Assyriology, Babylonian chronology, ancient Israelite and Judahite history, calendrical history, textual criticism, mathematics, and epistemology | Separates accession treatment, year boundaries, co-regencies, textual witnesses, and numerical meanings; tests them against Scriptural synchronisms without premature calendar conversion |
 
+| [072](investigations/072-TESTING-THE-SYNCHRONISM-NETWORK-ISRAEL-JUDAH-BABYLON-ASSYRIA-AND-PERSIA.md) | Testing the Synchronism Network: Israel, Judah, Babylon, Assyria, and Persia as Interlocking Chronological Records | Biblical studies, KJV textual study, Assyriology, Babylonian studies, Achaemenid history, epigraphy, archaeology, astronomy, calendrical history, textual criticism, mathematics, data modeling, and epistemology | Maps direct Scriptural synchronisms, external ruler identifications, parallel event accounts, astronomical anchors, model-dependent links, and missing edges while preserving anti-circularity controls |
+
 ## Next proposed investigation
 
-Investigation 072 should test the synchronism network across Israel, Judah, Babylon, Assyria, and Persia. It should connect records only where the evidence establishes a direct or defensible inferred relationship, preserve missing links, and test the network without silently changing regnal conventions.
+Investigation 073 should audit calendar conversion: month systems, lunar months, intercalation, year boundaries, and astronomical checks. It must preserve original source dates and expose every conversion input and rule.
 
 
 ## Indexing standard
