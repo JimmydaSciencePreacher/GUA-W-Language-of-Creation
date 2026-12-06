@@ -124,13 +124,9 @@ This repository begins a new research sequence. No earlier investigation numberi
 
 | [082](investigations/082-SEMANTIC-PROVENANCE-VALIDATION-AND-DEPENDENCY-CLOSURE.md) | Semantic Provenance Validation and Dependency Closure | Software engineering, graph theory, data architecture, archival science, provenance research, formal validation, and epistemology | Investigation specification added; semantic validator and tests not yet implemented |
 
-## Next proposed investigation
+| [083](investigations/083-INDEPENDENT-WITNESS-COLLATION-AND-CONFLICT-PRESERVATION.md) | Independent Witness Collation and Conflict Preservation | Textual criticism, papyrology, manuscript studies, epigraphy, archival science, source criticism, data architecture, graph theory, reproducible research, uncertainty analysis, and epistemology | Specifies source-preserving readings, provenance-based independence, alignment, variant records, restoration boundaries, adjudication, append-only revision history, and conflict-preserving reports; schema extension and implementation pending |
 
-**Investigation 082 — Semantic Provenance Validation and Dependency Closure** has been added as a written investigation specification. It defines relation-specific node-type constraints, required upstream paths, cycle policy, dependency closure, operation-input manifests, status propagation, and a test plan. The semantic validator and its tests remain unimplemented; no test pass is claimed.
 
-Investigation 081 established the first typed graph and structural validator. Investigation 082 specifies how semantic correctness and complete lineage are to be examined before any date calculation is attempted.
-
-**Next proposed investigation 083 — Independent Witness Collation and Conflict Preservation** should establish how competing readings, variants, damaged signs, editorial restorations, and conflicting catalogue statements are represented and compared without overwriting source records or prematurely selecting a preferred reading.
 
 
 
