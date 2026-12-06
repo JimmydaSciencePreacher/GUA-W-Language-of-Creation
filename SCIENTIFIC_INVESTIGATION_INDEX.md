@@ -115,6 +115,9 @@ This repository begins a new research sequence. No earlier investigation numberi
 
 | [078](investigations/078-PROSPECTIVE-HOLDOUT-SELECTION-AND-PREREGISTERED-CHRONOLOGICAL-TEST.md) | Prospective Holdout Selection and Preregistered Chronological Test | Biblical studies, Egyptian chronology, Demotic studies, Aramaic studies, Achaemenid history, Assyriology, calendrical history, source criticism, data provenance, model validation, and epistemology | Selects and classifies Elephantine papyri as prospective chronological test candidates; defines holdout categories, dependency closure, preregistration, and anti-circularity controls; no test result claimed pending model freeze and collation |
 
+
+| [079](investigations/079-SOURCE-COLLATION-AND-MODEL-FREEZE-FROM-CANDIDATE-RECORD-TO-REPRODUCIBLE-TEST.md) | Source Collation and Model Freeze: From Candidate Record to Reproducible Test | Egyptology, Demotic studies, papyrology, textual criticism, Achaemenid history, calendrical history, software engineering, data provenance, reproducible research, uncertainty analysis, and epistemology | Audits Elephantine date expressions at transcription and catalogue levels; distinguishes source wording, translation, normalized metadata, ruler identification, and modern conversion; establishes that a written specification is not an executable clock and that software freeze is blocked pending implementation |
+
 ## Next proposed investigation
 
 **Investigation 078 — Prospective Holdout Selection and Preregistered Chronological Test** should identify candidate source records outside the current construction and calibration set, map their dependency closure, define a precise test proposition, freeze model versions and acceptance criteria, and determine whether any candidate qualifies as independent at the level claimed.
