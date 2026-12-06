@@ -109,7 +109,7 @@ The evidence from Babylonian administrative documents, astronomical diaries, and
 
 - Months began in relation to the first visibility of the lunar crescent after sunset.
 - Months had 29 or 30 days.
-- The day began at sunset.
+- The day began at sunset in the Babylonian system.
 - The ordinary year contained twelve lunar months.
 - An additional month was inserted when necessary to keep the calendar aligned with the seasonal year.
 - In the first millennium BCE, the intercalary month was generally a second Ulūlu (month VI) or a second Addaru (month XII).
@@ -153,9 +153,9 @@ It is not a minor adjustment. It changes the count of months between two dated e
 
 The evidence does not support treating every Babylonian century as if one fixed intercalation rule had always been in force.
 
-In earlier periods, intercalation could be irregular and authorized by royal instruction. In the first millennium BCE, the insertion of a second Ulūlu or second Addaru is documented. A more regular nineteen-year scheme, containing seven additional months, became established in the later sixth/fifth-century BCE transition and was systematically used in the Persian period.
+In earlier periods, intercalation could be irregular and authorized by royal instruction. In the first millennium BCE, the insertion of a second Ulūlu or second Addaru is documented. 
 
-The exact development and date of standardization are scholarly questions. The investigation must not flatten the evidence into a timeless rule.
+
 
 ### 5.2 The nineteen-year relation
 
@@ -244,7 +244,7 @@ The complete conversion therefore requires both the calendar-year rule and the r
 
 ## 7. Day boundaries: sunset is not a universal assumption without source evidence
 
-The Babylonian day began at sunset. This is supported by the Babylonian calendar evidence.
+The Babylonian day began at sunset in the calendar system discussed here. This is supported by the Babylonian calendar evidence; do not universalize this finding to every ancient society or every biblical period without source-specific evidence.
 
 The biblical text also contains the recurring formula “evening and the morning” (Genesis 1) and instructions concerning observances from evening to evening (Leviticus 23:32). These are important textual witnesses to day structure.
 
@@ -599,7 +599,7 @@ The established architecture remains **Author → Word → Creation → Witness*
 6. Babylonian month beginnings were tied to the first visible lunar crescent after sunset.
 7. The Babylonian day began at sunset.
 8. Intercalation practice developed historically; it must not be treated as one unchanging rule across all periods.
-9. A nineteen-year pattern with seven intercalary months is mathematically close to nineteen solar years, but the date and implementation of a regular scheme must be established from historical evidence.
+9. A nineteen-year pattern with seven intercalary months is mathematically close to nineteen solar years. Its historical adoption, degree of regularity, and formal status in particular periods remain matters for documentary investigation.
 10. Persian-period evidence reflects more than one regional calendrical tradition.
 
 ### Supported inferences
@@ -668,7 +668,7 @@ The following sources support the historical and calendrical claims. Primary tex
 
 ### Babylonian calendar and astronomy
 
-4. [“Theorization, Measurement, and Standardization of Calendrical Time,” Oxford Academic](https://academic.oup.com/edited-volume/43505/chapter/364127569). Discusses the Babylonian lunar calendar, month beginnings, intercalation, and historical development.
+4. [“Theorization, Measurement, and Standardization of Calendrical Time,” Oxford Academic](https://academic.oup.com/edited-volume/43505/chapter/364127569). Discusses Babylonian lunar months, first-crescent beginnings, sunset day boundaries, and the changing historical practice of intercalation.
 5. Richard A. Parker and Waldo H. Dubberstein, [*Babylonian Chronology 626 B.C.–A.D. 75*](https://oi.uchicago.edu/sites/default/files/uploads/shared/docs/babylonian_chronology_pd_1942.pdf). A foundational compilation of Babylonian dated chronology and intercalary months; use with later scholarship and published tablet evidence.
 6. [The Babylonian Calendar — Introduction](https://webspace.science.uu.nl/~gent0113/babylon/babycal_introduction.htm). Explains the first-crescent calendar, month lengths, intercalation, and the limits of its date-conversion tables.
 7. Mathieu Ossendrijver, [“Babylonian Scholarship and the Calendar during the Reign of Xerxes”](https://www.researchgate.net/publication/330702616_Babylonian_Scholarship_and_the_Calendar_during_the_reign_of_Xerxes). Examines calendar scholarship and the development of the nineteen-year intercalation cycle.
