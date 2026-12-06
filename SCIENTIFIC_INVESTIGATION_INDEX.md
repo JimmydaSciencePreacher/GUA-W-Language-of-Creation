@@ -90,9 +90,11 @@ This repository begins a new research sequence. No earlier investigation numberi
 | [066](investigations/066-WHAT-IS-ABIB-GRAIN-DEVELOPMENT-FIRSTFRUITS-AND-THE-FEAST-OF-WEEKS.md) | What Is Abib? Grain Development, Firstfruits, and the Feast of Weeks | Biblical studies, Biblical Hebrew, agricultural history, crop development, ancient calendar history, astronomy, and epistemology | Initial text-led and evidence-led investigation; distinguishes the grain term, month designation, harvest, firstfruits, and disputed count rules |
 
 
+| [067](investigations/067-BUILDING-THE-BIBLICAL-TIME-CLOCK-RULES-OBSERVATIONS-AND-EVENT-TESTING.md) | Building the Biblical Time Clock: Rules, Observations, and Event Testing | Biblical studies, biblical chronology, astronomy, calendar science, historical chronology, agricultural history, mathematics, data modeling, and epistemology | Design investigation; defines source-separated clock layers, explicit calendar hypotheses, event-test classes, anti-circularity controls, and uncertainty reporting |
+
 ## Next proposed investigation
 
-Investigation 067 should begin the reconstruction of the Biblical Time Clock's rules and data layers. Determine the minimum set of independent observations and explicit rules required to calculate a biblical date, and identify which calculations can be automated without assuming an unresolved calendar rule. Keep astronomical, Scriptural, agricultural, historical, and rule/hypothesis layers distinct. The clock should report its date, underlying rule, source evidence, location, uncertainty, and alternative result when models differ.
+Investigation 068 should build a Scriptural Date Register: extract exact KJV date statements, month/day/year references, durations, and relative sequences without converting them to modern dates. Distinguish explicit text from inference and classify each record by its potential to test a calendar hypothesis.
 
 
 ## Indexing standard
