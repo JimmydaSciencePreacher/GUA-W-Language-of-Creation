@@ -97,9 +97,11 @@ This repository begins a new research sequence. No earlier investigation numberi
 
 | [070](investigations/070-TESTING-THE-ANCHORS-INDEPENDENT-HISTORICAL-EVIDENCE-AND-REGNAL-YEAR-CONVENTIONS.md) | Testing the Anchors: Independent Historical Evidence and Regnal-Year Conventions | Biblical studies, Assyriology, Babylonian chronology, ancient Near Eastern history, astronomy, calendrical history, archaeology, mathematics, data provenance, and epistemology | Tests candidate Babylonian and Assyrian anchors, astronomical dating, primary artifacts, and biblical synchronisms while preserving uncertainty and anti-circularity controls |
 
+| [071](investigations/071-AUDITING-THE-REGNAL-YEAR-ENGINE-ACCESSION-NON-ACCESSION-CO-REGENCIES-AND-YEAR-BOUNDARIES.md) | Auditing the Regnal-Year Engine: Accession, Non-Accession, Co-Regencies, and Year Boundaries | Biblical studies, KJV textual study, Assyriology, Babylonian chronology, ancient Israelite and Judahite history, calendrical history, textual criticism, mathematics, and epistemology | Separates accession treatment, year boundaries, co-regencies, textual witnesses, and numerical meanings; tests them against Scriptural synchronisms without premature calendar conversion |
+
 ## Next proposed investigation
 
-Investigation 071 should audit the regnal-year engine: accession and non-accession systems, year boundaries, co-regencies, and the evidence for each convention in the relevant kingdoms. The rules must be tested against the complete synchronism record rather than selected to produce a preferred date.
+Investigation 072 should test the synchronism network across Israel, Judah, Babylon, Assyria, and Persia. It should connect records only where the evidence establishes a direct or defensible inferred relationship, preserve missing links, and test the network without silently changing regnal conventions.
 
 
 ## Indexing standard
