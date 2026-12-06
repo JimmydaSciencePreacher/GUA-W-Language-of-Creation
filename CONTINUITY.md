@@ -513,3 +513,38 @@ The investigation preserves source dates separately from converted dates. It exa
 The investigation preserves Author → Word → Creation → Witness; the Four-Question Study Method; the seven established descriptors; both comparison questions; and the Triple Constraint Law. The Biblical Time Clock remains a derivative instrument of the Witness.
 
 **Numbering and continuity:** Investigation 073 has been added and indexed. Investigation 074 is the next proposed investigation. The established GUA-W architecture and research method remain unchanged.
+
+
+
+## Current continuation: Investigation 074 — Testing the Biblical Time Clock
+
+**Investigation 074 — Testing the Biblical Time Clock: Data Model, Conversion Engine, Uncertainty, and Independent Validation** has been added at `investigations/074-TESTING-THE-BIBLICAL-TIME-CLOCK-DATA-MODEL-CONVERSION-ENGINE-UNCERTAINTY-AND-INDEPENDENT-VALIDATION.md` and indexed.
+
+The investigation defines the clock as an auditable instrument, not a date-producing authority. It separates immutable source witnesses, transcription, date expressions, historical identifications, calendar and regnal models, conversion operations, candidate results, uncertainty, conflicts, and validation.
+
+**Central safeguards:** Original source wording is never overwritten by a converted date. Calendar and regnal models are versioned independently. Every transformation records its inputs, rules, parameters, and outputs. Alternative hypotheses remain separate rather than being averaged into a fictitious date. Uncertainty is classified by source, identification, calendar, astronomy, and computation. Records used for model construction or calibration are not presented as independent holdouts. Software tests remain distinct from historical corroboration.
+
+The investigation preserves the Four-Question Study Method, all seven established descriptors, both comparison questions, and the Triple Constraint Law. The governing order remains **Author → Word → Creation → Witness**. The Biblical Time Clock remains a derivative instrument of the Witness, not a new GUA-W layer.
+
+**Next investigation 075:** Build the first small, reviewed test dataset by selecting, transcribing, citing, and validating Scriptural and historical date witnesses; classifying source dependencies; and reserving genuine holdout records for independent testing.
+
+**Numbering and continuity:** Investigation 074 has been added and indexed. Investigation 075 is the next investigation. The established GUA-W architecture and research method remain unchanged.
+
+
+## Current continuation: Investigation 075 — Building the First Test Dataset
+
+**Investigation 075 — Building the First Test Dataset: Selecting, Transcribing, and Validating Scriptural and Historical Date Witnesses** has been added at `investigations/075-BUILDING-THE-FIRST-TEST-DATASET-SELECTING-TRANSCRIBING-AND-VALIDATING-SCRIPTURAL-AND-HISTORICAL-DATE-WITNESSES.md` and indexed.
+
+The investigation defines a source-preserving dataset rather than a flat list of converted dates. It specifies stable source identifiers, exact source locations, transcription and edition provenance, explicit-versus-contextual date fields, relationship and dependency labels, model-role assignments, review status, uncertainty, and version history.
+
+**Initial Scriptural records:** Haggai's Darius-period dates test within-month sequence, repeated dates, and contextual omissions; Zechariah and Ezra extend the Darius-period comparison; Ezekiel tests multiple year expressions and epoch ambiguity; and 2 Kings 25:8 / Jeremiah 52:12 preserve the seventh-day/tenth-day difference rather than harmonizing it by assumption.
+
+**Initial external records:** Babylonian Chronicle 5 / BM 21946, astronomical diary VAT 4956, and Assyrian Eponym Chronicle K. 51 are registered as distinct documentary or astronomical witnesses. Their source wording, artifact identity, publication history, modern identification, and evidentiary reach must remain separate. The Assyrian eponym/eclipse record is a separate chronological-period test, not a direct sixth-century anchor.
+
+**Central finding:** The first dataset can test source preservation, transcription discipline, relationship classification, and software behavior. It cannot yet claim a blind independent historical holdout because prior investigations have already discussed some of these candidate anchors. A genuine holdout must be selected prospectively after model rules and acceptance criteria are frozen.
+
+The investigation preserves the Four-Question Study Method, seven established descriptors, both comparison questions, and Triple Constraint Law. The governing order remains **Author → Word → Creation → Witness**. No new GUA-W layer or research method is introduced.
+
+**Next investigation 076:** Audit and collate the first source records: freeze the KJV edition, verify Scriptural date transcriptions and contextual fields, collate BM 21946 against its published edition and artifact images, collate selected VAT 4956 entries against Sachs and Hunger, collate K. 51 against Millard and ORACC, record review and corrections, and establish a prospective holdout procedure before further model tuning.
+
+**Numbering and continuity:** Investigation 075 has been added and indexed. Investigation 076 is the next investigation. The established GUA-W architecture and research method remain unchanged.

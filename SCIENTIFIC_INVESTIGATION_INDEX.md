@@ -105,7 +105,11 @@ This repository begins a new research sequence. No earlier investigation numberi
 
 | [074](investigations/074-TESTING-THE-BIBLICAL-TIME-CLOCK-DATA-MODEL-CONVERSION-ENGINE-UNCERTAINTY-AND-INDEPENDENT-VALIDATION.md) | Testing the Biblical Time Clock: Data Model, Conversion Engine, Uncertainty, and Independent Validation | Biblical studies, chronology, calendrical history, metrology, software engineering, database design, data provenance, uncertainty analysis, statistics, testing, and epistemology | Defines immutable source witnesses, versioned calendar and regnal models, auditable conversion operations, alternative results, uncertainty, conflict preservation, software tests, and independent validation |
 
+| [075](investigations/075-BUILDING-THE-FIRST-TEST-DATASET-SELECTING-TRANSCRIBING-AND-VALIDATING-SCRIPTURAL-AND-HISTORICAL-DATE-WITNESSES.md) | Building the First Test Dataset: Selecting, Transcribing, and Validating Scriptural and Historical Date Witnesses | Biblical studies, KJV textual study, Assyriology, Babylonian chronology, astronomical diaries, epigraphy, calendrical history, data provenance, database design, software testing, and epistemology | Defines a small source-preserving dataset; registers Haggai, Zechariah, Ezra, Ezekiel, parallel destruction accounts, BM 21946, VAT 4956, and K. 51; classifies dependencies and prevents circular holdout claims |
+
 ## Next proposed investigation
+
+Investigation 076 should audit and collate the first Scriptural and external source records, verify transcription provenance, and establish a prospective holdout procedure before further model tuning.
 
 Investigation 075 should build the first small, reviewed test dataset: select, transcribe, cite, and validate Scriptural and historical date witnesses; classify dependencies; and reserve genuine holdout records for independent testing.
 
