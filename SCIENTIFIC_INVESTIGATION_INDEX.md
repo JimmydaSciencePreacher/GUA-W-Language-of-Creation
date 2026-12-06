@@ -118,11 +118,13 @@ This repository begins a new research sequence. No earlier investigation numberi
 
 | [079](investigations/079-SOURCE-COLLATION-AND-MODEL-FREEZE-FROM-CANDIDATE-RECORD-TO-REPRODUCIBLE-TEST.md) | Source Collation and Model Freeze: From Candidate Record to Reproducible Test | Egyptology, Demotic studies, papyrology, textual criticism, Achaemenid history, calendrical history, software engineering, data provenance, reproducible research, uncertainty analysis, and epistemology | Audits Elephantine date expressions at transcription and catalogue levels; distinguishes source wording, translation, normalized metadata, ruler identification, and modern conversion; establishes that a written specification is not an executable clock and that software freeze is blocked pending implementation |
 
+| [080](investigations/080-CLOCK-IMPLEMENTATION-FROM-FROZEN-SPECIFICATION-TO-EXECUTABLE-TESTABLE-SYSTEM.md) | Clock Implementation: From Frozen Specification to Executable, Testable System | Software engineering, data modeling, testing, chronology, source criticism, calendrical history, data provenance, uncertainty analysis, and epistemology | Implements the first source-preserving Python core; separates source and normalized fields, assesses supported precision, adds a P. Berlin P. 13582 fixture and five passing local unit tests; no calendar conversion implemented |
+
 ## Next proposed investigation
 
-**Investigation 078 — Prospective Holdout Selection and Preregistered Chronological Test** should identify candidate source records outside the current construction and calibration set, map their dependency closure, define a precise test proposition, freeze model versions and acceptance criteria, and determine whether any candidate qualifies as independent at the level claimed.
+**Investigation 081 — Schema and Provenance Graph: Typed Records for Witness, Date Expression, Identification, Calendar Rule, Regnal Rule, and Operation Log** should expand the initial evidence core into explicit typed records and traceable relationships. It must preserve original wording, transcription, translation, normalization, identification, assumptions, review status, and revision history without overwriting earlier evidence.
 
-Investigation 077 established the dependency graph and independence classifications. A source already used in model construction or calibration must not be presented as a blind holdout for that model. If no candidate meets the independence criteria, record that result rather than forcing a test.
+Investigation 080 introduced the first executable source-preserving core. Investigation 081 should strengthen the data architecture before any calendar conversion engine is added.
 
 
 
