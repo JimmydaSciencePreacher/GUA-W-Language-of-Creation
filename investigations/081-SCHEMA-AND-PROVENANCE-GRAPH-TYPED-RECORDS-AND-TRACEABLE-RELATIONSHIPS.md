@@ -243,7 +243,7 @@ Author → Word → Creation → Witness, the Four-Question Study Method, seven 
 5. The Pap. Berlin P. 13582 example is represented as eleven nodes and eleven edges.
 6. Unresolved calendar and regnal rules remain unresolved.
 7. The conversion operation is marked not run; no calculated date is claimed.
-8. Five graph tests have been added; automated execution remains to be confirmed.
+8. Five graph tests have been added and executed in GitHub Actions. Combined with the five Investigation 080 evidence tests, the workflow ran ten tests and all ten passed.
 9. Structural graph validity is not proof of historical accuracy or independent review.
 
 ## 15. Next investigation
