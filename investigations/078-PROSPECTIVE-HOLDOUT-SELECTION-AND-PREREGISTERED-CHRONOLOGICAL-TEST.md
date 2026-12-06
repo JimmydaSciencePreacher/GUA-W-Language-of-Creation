@@ -147,7 +147,7 @@ The record is potentially valuable because it belongs to a different documentary
 
 A secondary discussion reports that B47 is dated to Darius I's year 27 and discusses an Egyptian date. That discussion is a discovery aid, not a substitute for direct source collation.
 
-**Current classification:** Candidate requiring source-level collation. Not yet admitted to the test set. Do not import the catalogue's Gregorian conversion as a source fact.
+**Current classification:** Candidate requiring source-level collation. Not yet admitted to the test set. Do not import the catalogue's Gregorian conversion as a source fact. The Elephantine project's broader catalogue identifies other Darius I documents with day-bearing dates, including P. Berlin P. 13572 and P. Berlin P. 13536; those remain separate candidates with ruler-identification caveats.
 
 ### 4.3 Candidate C — Papyrus München, Loeb 1
 
@@ -163,13 +163,24 @@ Bob Becking, “Time and Space in the Aramaic Documents from Elephantine,” in 
 
 **Current classification:** Excluded from the initial holdout until the object identity, edition reference, and month reading are reconciled. The disagreement itself is a useful source-audit finding.
 
+### 4.5 Additional day-bearing candidates: useful, but not yet admitted
+
+The institutional catalogue also identifies two Demotic documents with day-bearing Egyptian dates assigned to Darius I:
+
+- **Pap. Berlin P. 13572**, dataset 100290: the catalogue assigns regnal year 30, Mecheir 15, Darius I. Its dating comment says “internal dating, without name of the ruler.” The document's date therefore supplies a day, month, and year expression, but the identification of the ruler is not explicit in the date line as represented by the catalogue. Object record: https://elephantine.smb.museum/objects/object.php?o=100290
+- **Pap. Berlin P. 13536**, dataset 100420: the catalogue assigns regnal year 24, Phamenoth 6, Darius I, again with the comment “internal dating, without name of the ruler.” Object record: https://elephantine.smb.museum/objects/object.php?o=100420
+
+These are promising candidates for a future day-level test, but the catalogue's normalized ruler assignment must not be confused with an explicit ruler name in the source. Before admission, inspect the document, its publication, the date formula, the basis for assigning Darius I, and the calendar conversion independently. Until then, classify both as **candidate; ruler identification and source collation pending**.
+
+This distinction improves the candidate search: P. Berlin P. 13582 is strongest for an explicitly named Darius and month-level source-preservation test, while P. Berlin P. 13572 and P. 13536 may be stronger for day-level testing if their ruler identifications and readings are independently established.
+
 ### 4.4 Candidate comparison
 
 | Candidate | Distinct artifact? | Date detail available | Main limitation | Current status |
 |---|---|---|---|---|
 | Berlin P. 13582 | Yes | Darius year 35; Pharmuthi; no day | No day; absolute Darius chronology remains an upstream dependency | Provisional known prospective candidate |
 | Berlin P. 13489 / B47 | Yes | Darius year 27; date details need direct collation | Source-to-calendar mapping not yet fully audited | Candidate pending |
-| München Loeb 1 | Yes | Catalogue and scholarly discussion differ on month | Identity/reading conflict unresolved | Excluded pending reconciliation |
+| München Loeb 1 | Yes | Catalogue and scholarly discussion differ on month | Identity/reading conflict unresolved | Excluded pending reconciliation |\n| Berlin P. 13572 | Yes | Darius year 30; Mecheir 15 in catalogue | Catalogue says ruler identification is internal, not named in date line | Candidate; collation and ruler identification pending |\n| Berlin P. 13536 | Yes | Darius year 24; Phamenoth 6 in catalogue | Catalogue says ruler identification is internal, not named in date line | Candidate; collation and ruler identification pending |
 
 The candidate set must remain small and source-auditable. A large set of uncollated dates would create the appearance of statistical strength without establishing what the documents actually say.
 
@@ -463,12 +474,12 @@ If these requirements are not met, the correct status remains **test designed; e
 
 1. Elephantine project, **Pap. Berlin P. 13582**, dataset 100280. Object identity, physical condition, provenance, Demotic transcription, translation, date formula, and bibliographic references: https://elephantine.smb.museum/objects/object.php?o=100280
 2. Elephantine project, **Pap. Berlin P. 13489**, dataset 100730; catalogue record associated with TAD B.5.1 / Porten B47: https://elephantine.smb.museum/objects/object.php?o=100730
-3. Elephantine project, **Pap. München, Loeb 1**, dataset 307473: https://elephantine.smb.museum/objects/object.php?o=307473
-4. Bob Becking, “Time and Space in the Aramaic Documents from Elephantine,” in *Chronoi – Topoi: Concepts of Time and Space as Literary Devices in Second Temple Judaism*, ed. Alexandra Grund-Wittenberg and Martina Kepper (De Gruyter, 2026), pp. 55–73. The chapter notes the use of Egyptian and Babylonian calendars in the Elephantine Aramaic documents and discusses time expressions, including a Demotic document from year 36: https://doi.org/10.1515/9783112240366
-5. Leo Depuydt, “Evidence for Accession Dating under the Achaemenids,” *Journal of the American Oriental Society* 115, no. 2 (1995): 193–204. This study discusses possible variation in Achaemenid accession dating and is relevant to the caution against assuming one regnal convention across all settings: https://doi.org/10.2307/604664
-6. Bezalel Porten and Ada Yardeni, *Textbook of Aramaic Documents from Ancient Egypt*, vol. II: *Contracts* (Jerusalem, 1989), including TAD B.5.1.
-7. Cary J. Martin, *The Demotic Texts* (1996), including the publication references for the Elephantine Demotic documents.
-8. Investigations 067–077, which establish the Scriptural Date Register, synchronism network, calendar and regnal audits, clock data model, first dataset, source collation protocol, and source dependency graph.
+3. Elephantine project, **Pap. München, Loeb 1**, dataset 307473: https://elephantine.smb.museum/objects/object.php?o=307473\n4. Elephantine project, **Pap. Berlin P. 13572**, dataset 100290; catalogue assigns Darius I year 30, Mecheir 15, with internal dating and no ruler name in the date formula: https://elephantine.smb.museum/objects/object.php?o=100290\n5. Elephantine project, **Pap. Berlin P. 13536**, dataset 100420; catalogue assigns Darius I year 24, Phamenoth 6, with internal dating and no ruler name in the date formula: https://elephantine.smb.museum/objects/object.php?o=100420
+6. Bob Becking, “Time and Space in the Aramaic Documents from Elephantine,” in *Chronoi – Topoi: Concepts of Time and Space as Literary Devices in Second Temple Judaism*, ed. Alexandra Grund-Wittenberg and Martina Kepper (De Gruyter, 2026), pp. 55–73. The chapter notes the use of Egyptian and Babylonian calendars in the Elephantine Aramaic documents and discusses time expressions, including a Demotic document from year 36: https://doi.org/10.1515/9783112240366
+7. Leo Depuydt, “Evidence for Accession Dating under the Achaemenids,” *Journal of the American Oriental Society* 115, no. 2 (1995): 193–204. This study discusses possible variation in Achaemenid accession dating and is relevant to the caution against assuming one regnal convention across all settings: https://doi.org/10.2307/604664
+8. Bezalel Porten and Ada Yardeni, *Textbook of Aramaic Documents from Ancient Egypt*, vol. II: *Contracts* (Jerusalem, 1989), including TAD B.5.1.
+9. Cary J. Martin, *The Demotic Texts* (1996), including the publication references for the Elephantine Demotic documents.
+10. Investigations 067–077, which establish the Scriptural Date Register, synchronism network, calendar and regnal audits, clock data model, first dataset, source collation protocol, and source dependency graph.
 
 The institutional object record is the primary online source used here for P. Berlin P. 13582. The modern date range displayed in a catalogue is not treated as wording on the papyrus and is not imported as the test's expected answer.
 
