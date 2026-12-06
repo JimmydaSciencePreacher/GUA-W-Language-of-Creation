@@ -6,6 +6,7 @@ This repository begins a new research sequence. No earlier investigation numberi
 
 | Number | Title | Primary disciplines | Status |
 |---|---|---|---|
+| [064](investigations/064-THE-SIGNS-AND-SEASONS-GENESIS-1-14-18.md) | The Signs and Seasons: Genesis 1:14–18 | Biblical studies, Hebrew textual interpretation, astronomy, calendrical history, epistemology, and AI evaluation | Initial text-led and evidence-led investigation; distinguishes signs, appointed times, astronomical cycles, and the limits of the Witness |
 | [001](investigations/001-HYDROGEN-SPECTRAL-LINES-ATOMIC-ENERGY-LEVELS.md) | Hydrogen's Spectral Lines: Atomic Energy Levels Made Observable | Atomic physics, quantum mechanics, spectroscopy, physical chemistry | Four-question review complete |
 | [002](investigations/002-HELIUM-ATOMIC-SPECTRA-SECOND-ELECTRON.md) | Helium's Atomic Spectra: The Effect of a Second Electron | Atomic physics, quantum mechanics, spectroscopy, physical chemistry | Initial investigation and four-question review recorded |
 | [003](investigations/003-LITHIUM-ATOMIC-SPECTRUM-THREE-ELECTRONS.md) | Lithium's Atomic Spectrum: Three Electrons, Shell Structure, and the Limits of the Helium Comparison | Atomic physics, quantum mechanics, spectroscopy, physical chemistry | Initial investigation and four-question review recorded |
@@ -87,7 +88,7 @@ This repository begins a new research sequence. No earlier investigation numberi
 
 ## Next proposed investigation
 
-Investigation 063 should follow the unresolved questions from Investigation 062 into Revelation 7, 16–17, 19–20, and 22, especially the seal of God, the beast's mark, the false prophet, the book of life, and the names borne by the servants of God. Preserve the distinctions among seal, mark, name, and book; do not assume they are lexically identical.
+Investigation 065 may continue the unresolved question from Investigation 064: how did Israel recognize the beginning of months and determine the appointed times of the LORD's feasts? Begin with Exodus 12:1–2; Leviticus 23; Numbers 10:10; Numbers 28–29; Deuteronomy 16; Psalm 81:3; and relevant historical evidence for ancient Israelite calendar practice. Distinguish Scriptural instructions, historical observation and calculation, and later calendar development.
 
 ## Indexing standard
 
