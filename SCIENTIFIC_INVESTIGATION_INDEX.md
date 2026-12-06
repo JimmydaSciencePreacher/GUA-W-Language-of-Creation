@@ -92,7 +92,13 @@ This repository begins a new research sequence. No earlier investigation numberi
 
 | [067](investigations/067-BUILDING-THE-BIBLICAL-TIME-CLOCK-RULES-OBSERVATIONS-AND-EVENT-TESTING.md) | Building the Biblical Time Clock: Rules, Observations, and Event Testing | Biblical studies, biblical chronology, astronomy, calendar science, historical chronology, agricultural history, mathematics, data modeling, and epistemology | Design investigation; defines source-separated clock layers, explicit calendar hypotheses, event-test classes, anti-circularity controls, and uncertainty reporting |
 
+| [068](investigations/068-THE-SCRIPTURAL-DATE-REGISTER-KJV-DATE-STATEMENTS-AND-TEMPORAL-RELATIONSHIPS.md) | The Scriptural Date Register: KJV Date Statements and Temporal Relationships | Biblical studies, KJV textual study, biblical chronology, calendrical history, historical chronology, data modeling, and epistemology | Initial register; preserves KJV month/day/year statements, durations, sequences, synchronisms, and uncertainty without modern-date conversion |
+
 ## Next proposed investigation
+
+Investigation 069 should audit a selected set of register entries in full context: Exodus and wilderness chronology; Kings/Chronicles dates; parallel Jerusalem-fall accounts in Kings and Jeremiah; Ezekiel's captivity-year dating; and the regnal dates in Haggai and Zechariah. Identify the event, exact temporal wording, parallel relationships, required epoch, and availability of independent historical anchors before converting any date.
+
+## Indexing standard
 
 Investigation 068 should build a Scriptural Date Register: extract exact KJV date statements, month/day/year references, durations, and relative sequences without converting them to modern dates. Distinguish explicit text from inference and classify each record by its potential to test a calendar hypothesis.
 
