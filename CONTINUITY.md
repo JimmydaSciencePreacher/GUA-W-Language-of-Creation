@@ -354,3 +354,18 @@ The video discussion of Romans 1:1–7 raises this as a question for examination
 
 **Continuity rule:** This Romans question is a parallel inquiry. It does not change Investigation 063's primary textual sequence or central question concerning God's seal, the beast's mark, the names written on the faithful, and the Lamb's Book of Life.
 
+
+
+## Current continuation: Investigation 064 — The Signs and Seasons
+
+**Investigation 064 — The Signs and Seasons: Genesis 1:14–18** has been added at `investigations/064-THE-SIGNS-AND-SEASONS-GENESIS-1-14-18.md`.
+
+The investigation begins with Genesis 1:14–18 (KJV), examines the Hebrew terms *'otot* (“signs”) and *mo'adim* (“seasons/appointed times”), and follows relevant Scriptural passages including Exodus 12:1–2; Leviticus 23; Deuteronomy 16; and Psalm 104:19. It compares those textual findings with established astronomical explanations of day/night, the year, Earth's seasons, and lunar phases.
+
+**Central finding:** Genesis assigns the heavenly lights functions relating to signs, appointed times, days, and years before humanity appears in the creation sequence. Psalm 104:19 explicitly connects the Moon with appointed times. Astronomy independently explains the physical mechanisms behind daily, annual, seasonal, and lunar cycles. The human Witness can recognize and use these recurring patterns but does not originate them by observing them.
+
+**Distinctions preserved:** The investigation does not equate the Hebrew *mo'adim* automatically with only the four meteorological seasons; does not claim Genesis 1:14 gives a complete Israelite calendar; does not present modern astronomical mechanisms as explicit statements of Genesis; and does not turn “signs” into astrology or personal prediction. The relationship between the celestial cycles and the historical calendar practices of ancient Israel remains open for further examination.
+
+**Next upstream question:** How did Israel recognize the beginning of months and determine the appointed times of the LORD's feasts? The next examination should begin with Exodus 12:1–2; Leviticus 23; Numbers 10:10; Numbers 28–29; Deuteronomy 16; Psalm 81:3; and relevant historical evidence. Distinguish Scriptural instructions, historical observation and calculation, and later calendar development.
+
+**Numbering and continuity:** Investigation 064 has been added and indexed. Investigation 065 is the next available number. Author → Word → Creation → Witness, the Four-Question Study Method, the seven established descriptors, and the Triple Constraint Law remain unchanged.
