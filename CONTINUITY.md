@@ -641,3 +641,22 @@ The established Author → Word → Creation → Witness order, Four-Question St
 **Next investigation 081:** Schema and Provenance Graph — Typed Records for Witness, Date Expression, Identification, Calendar Rule, Regnal Rule, and Operation Log.
 
 **Numbering and continuity:** Investigation 080 has begun and is documented. Investigation 081 is the next proposed investigation. The established GUA-W architecture and research method remain unchanged.
+
+
+## Current continuation: Investigation 081 — Schema and Provenance Graph
+
+**Investigation 081 — Schema and Provenance Graph: Typed Records and Traceable Relationships** has been added. It extends the initial clock evidence core with a JSON Schema, a standard-library graph validator, a Pap. Berlin P. 13582 provenance-graph fixture, five graph-validation test definitions, and a GitHub Actions workflow for running the clock test suite.
+
+**Typed records:** witness, date expression, transcription, translation, normalization, historical identification, calendar rule, regnal rule, calculation operation, result, and review.
+
+**Typed relationships:** contains_date_expression, transcribes, translates, normalizes, proposes_identification, candidate_calendar_rule, candidate_regnal_rule, used_by, produces, reviewed_by, supports, contradicts, supersedes, and derived_from.
+
+**Demonstration graph:** The Pap. Berlin P. 13582 fixture contains eleven nodes and eleven edges. It keeps the catalogue's normalized ruler/month labels separate from the source date expression. Calendar and regnal rules remain unresolved; the conversion operation is marked not run; the result is marked not generated. The graph's structural validity must not be confused with historical verification.
+
+**Validator scope:** Checks graph shape, required shared node fields, known node types and relations, unique identifiers, endpoint references, self-edges, and presence of a witness root. Relation-specific type constraints, required dependency paths, cycle policy, dependency closure, and immutable revision history remain future work.
+
+**Test status:** Five graph test definitions have been added. A GitHub Actions workflow has been added to run all tests on relevant pushes, pull requests, and manual dispatch. Do not report the new tests as passing until a workflow run has actually completed successfully.
+
+**Next investigation 082:** Semantic Provenance Validation and Dependency Closure.
+
+The established Author → Word → Creation → Witness order, Four-Question Study Method, seven descriptors, two comparison questions, and Triple Constraint Law remain unchanged. Investigation 081 adds data architecture, not a new GUA-W layer or research method.
