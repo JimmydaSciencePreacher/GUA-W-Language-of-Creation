@@ -120,7 +120,7 @@ This repository begins a new research sequence. No earlier investigation numberi
 
 | [080](investigations/080-CLOCK-IMPLEMENTATION-FROM-FROZEN-SPECIFICATION-TO-EXECUTABLE-TESTABLE-SYSTEM.md) | Clock Implementation: From Frozen Specification to Executable, Testable System | Software engineering, data modeling, testing, chronology, source criticism, calendrical history, data provenance, uncertainty analysis, and epistemology | Implements the first source-preserving Python core; separates source and normalized fields, assesses supported precision, adds a P. Berlin P. 13582 fixture and five passing local unit tests; no calendar conversion implemented |
 
-| [081](investigations/081-SCHEMA-AND-PROVENANCE-GRAPH-TYPED-RECORDS-AND-TRACEABLE-RELATIONSHIPS.md) | Schema and Provenance Graph: Typed Records and Traceable Relationships | Software engineering, data architecture, archival science, textual criticism, chronology, provenance research, and reproducible science | Adds typed provenance schema, graph validator, P. Berlin P. 13582 graph fixture, five test definitions, and GitHub Actions workflow; historical validation and workflow execution pending |
+| [081](investigations/081-SCHEMA-AND-PROVENANCE-GRAPH-TYPED-RECORDS-AND-TRACEABLE-RELATIONSHIPS.md) | Schema and Provenance Graph: Typed Records and Traceable Relationships | Software engineering, data architecture, archival science, textual criticism, chronology, provenance research, and reproducible science | Adds typed provenance schema, graph validator, P. Berlin P. 13582 graph fixture, five graph tests, and GitHub Actions workflow; all ten repository tests passed in hosted run #1; historical validation pending |
 
 ## Next proposed investigation
 
