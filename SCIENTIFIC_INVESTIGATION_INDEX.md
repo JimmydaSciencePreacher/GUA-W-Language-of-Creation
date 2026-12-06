@@ -112,6 +112,9 @@ This repository begins a new research sequence. No earlier investigation numberi
 
 | [077](investigations/077-SOURCE-DEPENDENCY-GRAPH-AND-INDEPENDENT-CHRONOLOGICAL-TESTING.md) | Source Dependency Graph and Independent Chronological Testing | Biblical studies, textual criticism, Assyriology, Babylonian studies, cuneiform studies, historical chronology, astronomy, data provenance, graph modeling, validation, and epistemology | Maps source, edition, transcription, identification, and model dependencies; defines dimensions of independence and prevents double-counting and circular holdout claims |
 
+
+| [078](investigations/078-PROSPECTIVE-HOLDOUT-SELECTION-AND-PREREGISTERED-CHRONOLOGICAL-TEST.md) | Prospective Holdout Selection and Preregistered Chronological Test | Biblical studies, Egyptian chronology, Demotic studies, Aramaic studies, Achaemenid history, Assyriology, calendrical history, source criticism, data provenance, model validation, and epistemology | Selects and classifies Elephantine papyri as prospective chronological test candidates; defines holdout categories, dependency closure, preregistration, and anti-circularity controls; no test result claimed pending model freeze and collation |
+
 ## Next proposed investigation
 
 **Investigation 078 — Prospective Holdout Selection and Preregistered Chronological Test** should identify candidate source records outside the current construction and calibration set, map their dependency closure, define a precise test proposition, freeze model versions and acceptance criteria, and determine whether any candidate qualifies as independent at the level claimed.
