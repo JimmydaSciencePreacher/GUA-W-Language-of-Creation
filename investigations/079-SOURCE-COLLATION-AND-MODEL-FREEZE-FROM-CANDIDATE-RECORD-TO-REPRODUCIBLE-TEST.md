@@ -561,3 +561,29 @@ Investigation 080 must not claim a completed clock until code exists, tests run,
 ---
 
 **The subject is investigated, and the Witness is investigated through the subject.**
+
+
+## 20. Verification addendum — institutional line-level transcription inspected
+
+After the initial draft, the institutional Elephantine object page was opened at its text section. It explicitly displays the line 1 Demotic transcription and its English translation. The page therefore supports a stronger statement than catalogue metadata alone: the **published transcription itself** was inspected, not merely inferred from the date table.
+
+The page displays:
+
+`ḥsb.t 35 ı͗bd 4 pr.t n pr-ꜥꜣ Tꜣrywš ꜥnḫ-wḏꜣ-snb ...`
+
+The same line is translated by the project as “35th regnal year, Phamuti of Pharaoh Dareios LPH.” The page also supplies editorial notes and a variant-reading apparatus for later lines. The object record identifies the image as `P_13582_Rv_R_001`, but marks it “Reserved Copyright.” The image was not inspected in this investigation; therefore **sign-level collation against the physical image remains pending**.
+
+This addendum corrects the evidence-status wording precisely:
+- catalogue metadata: inspected;
+- published line 1 transcription: inspected;
+- published translation: inspected;
+- image identifier and rights notice: inspected;
+- artifact image itself: not inspected;
+- independent paleographic collation: not performed.
+
+The institutional page further states that the text's beginnings are lost for approximately 15 mm, while otherwise describing the text as complete. The first line's displayed date formula remains available in the published transcription, but the physical preservation caveat remains attached to it.
+
+The source also distinguishes the date table's normalized month “Pharmuthi” from the transcription `ı͗bd 4 pr.t` and the translation “Phamuti.” These must remain separate representations connected by a documented normalization.
+
+**Source:** Elephantine project, Pap. Berlin P. 13582, dataset 100280, especially page sections “Text” (line 1), “Dates,” “Pictures,” and “Literature”: https://elephantine.smb.museum/objects/object.php?o=100280
+
