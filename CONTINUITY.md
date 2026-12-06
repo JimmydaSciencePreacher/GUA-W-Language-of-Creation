@@ -605,3 +605,22 @@ The investigation preserves Author → Word → Creation → Witness, the Four-Q
 **Next investigation 079:** Complete source collation, reconcile the outstanding date-reading issues, freeze the actual clock implementation and parameters, and arrange independent review before executing Test 078-A.
 
 **Numbering and continuity:** Investigation 078 has been added and indexed. Investigation 079 is the next proposed investigation. The established GUA-W architecture and research method remain unchanged.
+
+
+## Current continuation: Investigation 079 — Source Collation and Model Freeze
+
+**Investigation 079 — Source Collation and Model Freeze: From Candidate Record to Reproducible Test** has been added at `investigations/079-SOURCE-COLLATION-AND-MODEL-FREEZE-FROM-CANDIDATE-RECORD-TO-REPRODUCIBLE-TEST.md` and indexed.
+
+The investigation separates physical artifact, published transcription, translation, normalized month, historical identification, modern date conversion, and executable implementation.
+
+**Verified for P. Berlin P. 13582:** The institutional Elephantine page displays the line 1 Demotic transcription `ḥsb.t 35 ı͗bd 4 pr.t n pr-ꜥꜣ Tꜣrywš ...` and translates it as “35th regnal year, Phamuti of Pharaoh Dareios.” Its date table normalizes the month as Pharmuthi, assigns Darius I, year 35, and gives no day. The catalogue displays a modern interval of 16 July–14 August 487 BCE; this is catalogue metadata, not the ancient wording. The image is marked reserved copyright and was not inspected, so image-level paleographic collation remains pending.
+
+**Model status:** The inspected repository root contains research documents and the investigations directory, but no identifiable executable clock implementation, conversion-engine code, runtime/dependency declaration, machine-readable clock dataset, or automated test suite. The written specification can be frozen; a software/model version cannot yet be frozen. Test 078-A remains unexecuted.
+
+**Candidate distinctions:** P. Berlin P. 13572 and P. Berlin P. 13536 remain day-bearing catalogue candidates whose Darius I assignments are described as internal dating without the ruler's name. Their exact date lines and historical assignments require source-level collation. München Loeb 1 remains pending reconciliation of its month-reference issue.
+
+The investigation preserves Author → Word → Creation → Witness, the Four-Question Study Method, seven descriptors, two comparison questions, and the Triple Constraint Law. No new GUA-W layer or research method is introduced.
+
+**Next investigation 080:** Implement the clock from the frozen written specification: source-preserving data schema, distinct calendar and regnal configurations, transparent conversion pipeline, uncertainty branches, automated tests, and reproducible execution instructions. Do not claim a completed clock until code runs and its exact version and test report are recorded.
+
+**Numbering and continuity:** Investigation 079 has been added and indexed. Investigation 080 is the next proposed investigation. The established GUA-W architecture and research method remain unchanged.
