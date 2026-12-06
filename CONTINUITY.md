@@ -392,3 +392,20 @@ The investigation examines Exodus 9:31–32; Exodus 13:4; 23:15; 34:18; Leviticu
 **Next investigation:** Investigation 067 should define the minimum observations and rules needed for a working Biblical Time Clock, including which calculations can be automated without assuming unresolved calendar rules.
 
 **Numbering and continuity:** Investigation 066 has been added. Investigation 067 is the next proposed investigation. Author → Word → Creation → Witness, the Four-Question Study Method and its comparison questions, the seven established descriptors, and the Triple Constraint Law remain unchanged.
+
+
+## Current continuation: Investigation 067 — Building the Biblical Time Clock
+
+**Investigation 067 — Building the Biblical Time Clock: Rules, Observations, and Event Testing** has been added at `investigations/067-BUILDING-THE-BIBLICAL-TIME-CLOCK-RULES-OBSERVATIONS-AND-EVENT-TESTING.md`.
+
+This investigation turns the calendar research in Investigations 064–066 into a testable system design. It distinguishes a timekeeping clock, a calendar model, and biblical chronology, then defines six separate information layers: Scriptural, astronomical, agricultural, historical, rule/hypothesis, and event/test.
+
+**Central finding:** A Biblical Time Clock can calculate calendar hypotheses and test them against Scriptural event testimony only if it exposes the evidence, rule, location, independence, and uncertainty behind every result. It must not use an event to select a calendar rule and then present that same event as independent validation. Rules are frozen before a test; mismatches are reported rather than silently corrected.
+
+**Important safeguards:** The investigation distinguishes conjunction from month declaration, crop condition from calendar rule, relative chronology from absolute dating, and internal consistency from independent validation. It requires alternative models where evidence does not decide, and date outputs must include their provenance and uncertainty. It does not claim that the clock engine has yet been implemented or validated.
+
+**Four-Question method and GUA-W:** The four questions are applied recursively; the seven descriptors and both comparison questions are included. The Triple Constraint Law is applied across Biblical compliance, Scientific coherence, and GUA-W consistency. The architecture remains Author → Word → Creation → Witness; the clock is a derivative instrument of the Witness, not a new GUA-W layer or authority.
+
+**Next investigation 068:** Build a Scriptural Date Register by extracting exact KJV date statements, month/day/year references, durations, and relative sequences without converting them to modern dates. Classify what each text explicitly states, what must be inferred, and whether the record can independently test a calendar hypothesis.
+
+**Numbering and continuity:** Investigation 067 has been added and indexed. Investigation 068 is the next proposed investigation. The established GUA-W architecture, Four-Question Study Method, seven descriptors, comparison questions, and Triple Constraint Law remain unchanged.
