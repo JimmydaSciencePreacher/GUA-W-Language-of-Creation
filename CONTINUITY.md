@@ -443,3 +443,22 @@ The investigation audits selected records from Exodus and the wilderness chronol
 **Next investigation 070:** Test candidate independent historical evidence and regnal-year conventions. Distinguish the identification of a ruler from the independent dating of that ruler's reign, and do not use a calendar model to validate evidence that was used to construct that model.
 
 **Numbering and continuity:** Investigation 069 has been added and indexed. Investigation 070 is the next proposed investigation. The established GUA-W architecture and research method remain unchanged.
+
+
+## Current continuation: Investigation 070 — Testing the Anchors
+
+**Investigation 070 — Testing the Anchors: Independent Historical Evidence and Regnal-Year Conventions** has been added at `investigations/070-TESTING-THE-ANCHORS-INDEPENDENT-HISTORICAL-EVIDENCE-AND-REGNAL-YEAR-CONVENTIONS.md` and indexed.
+
+The investigation examines candidate external chronological anchors: Babylonian Chronicle 5 / BM 21946 and Jehoiachin's capture; VAT 4956 and Nebuchadnezzar's thirty-seventh year; the Assyrian Eponym Chronicle and the Bur-Sagale eclipse; and Darius-era royal and administrative records.
+
+**Central method:** Primary record → Identification → Independent dating → Scriptural synchronism → Chronological test.
+
+**Important safeguards:** The seventh-year/eighth-year difference between Jeremiah 52:28 and 2 Kings 24:12 is preserved rather than harmonized by assumption. The Jehoiachin capture is not confused with the later destruction of Jerusalem under Zedekiah. Astronomical observations, modern calculations, primary inscriptions, and historical reconstructions are treated as distinct evidence layers. Candidate anchors have limited evidentiary reach; none automatically establishes the entire biblical chronology.
+
+**Central finding:** Independent historical and astronomical anchors can constrain parts of the chronology, but each connection must be demonstrated. Evidence used to select a chronological rule cannot also be presented as independent confirmation of that same rule.
+
+The investigation preserves Author → Word → Creation → Witness; the Four-Question Study Method; the seven established descriptors; both comparison questions; and the Triple Constraint Law. The Biblical Time Clock remains a derivative instrument of the Witness, not a new GUA-W layer.
+
+**Next investigation 071:** Audit the regnal-year engine: accession and non-accession systems, calendar-year boundaries, co-regencies, and the evidence for each convention in the relevant kingdoms.
+
+**Numbering and continuity:** Investigation 070 has been added and indexed. Investigation 071 is the next proposed investigation. The established GUA-W architecture and research method remain unchanged.
