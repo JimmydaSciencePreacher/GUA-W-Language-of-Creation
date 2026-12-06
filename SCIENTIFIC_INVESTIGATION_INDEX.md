@@ -103,9 +103,11 @@ This repository begins a new research sequence. No earlier investigation numberi
 
 | [073](investigations/073-AUDITING-THE-CALENDAR-CONVERSION-MONTH-NAMES-YEAR-BOUNDARIES-INTERCALATION-AND-ASTRONOMICAL-CHECKS.md) | Auditing the Calendar Conversion: Month Names, Year Boundaries, Intercalation, and Astronomical Checks | Biblical studies, Hebrew Bible, Assyriology, Babylonian astronomy, Achaemenid history, historical astronomy, calendrical history, textual criticism, mathematics, data modeling, and epistemology | Preserves original date forms and audits month identity, month/day/year boundaries, intercalation, regional calendars, astronomical checks, and reproducible modern conversion |
 
+| [074](investigations/074-TESTING-THE-BIBLICAL-TIME-CLOCK-DATA-MODEL-CONVERSION-ENGINE-UNCERTAINTY-AND-INDEPENDENT-VALIDATION.md) | Testing the Biblical Time Clock: Data Model, Conversion Engine, Uncertainty, and Independent Validation | Biblical studies, chronology, calendrical history, metrology, software engineering, database design, data provenance, uncertainty analysis, statistics, testing, and epistemology | Defines immutable source witnesses, versioned calendar and regnal models, auditable conversion operations, alternative results, uncertainty, conflict preservation, software tests, and independent validation |
+
 ## Next proposed investigation
 
-Investigation 074 should test the Biblical Time Clock as an auditable data model and conversion engine. It should preserve original dates, store calendar and regnal rules independently, propagate uncertainty, retain multiple candidate conversions, and validate against independent records.
+Investigation 075 should build the first small, reviewed test dataset: select, transcribe, cite, and validate Scriptural and historical date witnesses; classify dependencies; and reserve genuine holdout records for independent testing.
 
 
 ## Indexing standard
