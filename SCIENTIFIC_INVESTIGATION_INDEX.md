@@ -101,9 +101,11 @@ This repository begins a new research sequence. No earlier investigation numberi
 
 | [072](investigations/072-TESTING-THE-SYNCHRONISM-NETWORK-ISRAEL-JUDAH-BABYLON-ASSYRIA-AND-PERSIA.md) | Testing the Synchronism Network: Israel, Judah, Babylon, Assyria, and Persia as Interlocking Chronological Records | Biblical studies, KJV textual study, Assyriology, Babylonian studies, Achaemenid history, epigraphy, archaeology, astronomy, calendrical history, textual criticism, mathematics, data modeling, and epistemology | Maps direct Scriptural synchronisms, external ruler identifications, parallel event accounts, astronomical anchors, model-dependent links, and missing edges while preserving anti-circularity controls |
 
+| [073](investigations/073-AUDITING-THE-CALENDAR-CONVERSION-MONTH-NAMES-YEAR-BOUNDARIES-INTERCALATION-AND-ASTRONOMICAL-CHECKS.md) | Auditing the Calendar Conversion: Month Names, Year Boundaries, Intercalation, and Astronomical Checks | Biblical studies, Hebrew Bible, Assyriology, Babylonian astronomy, Achaemenid history, historical astronomy, calendrical history, textual criticism, mathematics, data modeling, and epistemology | Preserves original date forms and audits month identity, month/day/year boundaries, intercalation, regional calendars, astronomical checks, and reproducible modern conversion |
+
 ## Next proposed investigation
 
-Investigation 073 should audit calendar conversion: month systems, lunar months, intercalation, year boundaries, and astronomical checks. It must preserve original source dates and expose every conversion input and rule.
+Investigation 074 should test the Biblical Time Clock as an auditable data model and conversion engine. It should preserve original dates, store calendar and regnal rules independently, propagate uncertainty, retain multiple candidate conversions, and validate against independent records.
 
 
 ## Indexing standard
