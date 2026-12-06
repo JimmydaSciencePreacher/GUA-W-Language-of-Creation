@@ -120,11 +120,13 @@ This repository begins a new research sequence. No earlier investigation numberi
 
 | [080](investigations/080-CLOCK-IMPLEMENTATION-FROM-FROZEN-SPECIFICATION-TO-EXECUTABLE-TESTABLE-SYSTEM.md) | Clock Implementation: From Frozen Specification to Executable, Testable System | Software engineering, data modeling, testing, chronology, source criticism, calendrical history, data provenance, uncertainty analysis, and epistemology | Implements the first source-preserving Python core; separates source and normalized fields, assesses supported precision, adds a P. Berlin P. 13582 fixture and five passing local unit tests; no calendar conversion implemented |
 
+| [081](investigations/081-SCHEMA-AND-PROVENANCE-GRAPH-TYPED-RECORDS-AND-TRACEABLE-RELATIONSHIPS.md) | Schema and Provenance Graph: Typed Records and Traceable Relationships | Software engineering, data architecture, archival science, textual criticism, chronology, provenance research, and reproducible science | Adds typed provenance schema, graph validator, P. Berlin P. 13582 graph fixture, five test definitions, and GitHub Actions workflow; historical validation and workflow execution pending |
+
 ## Next proposed investigation
 
-**Investigation 081 — Schema and Provenance Graph: Typed Records for Witness, Date Expression, Identification, Calendar Rule, Regnal Rule, and Operation Log** should expand the initial evidence core into explicit typed records and traceable relationships. It must preserve original wording, transcription, translation, normalization, identification, assumptions, review status, and revision history without overwriting earlier evidence.
+**Investigation 082 — Semantic Provenance Validation and Dependency Closure** should add relation-specific node-type constraints, required upstream paths, cycle policy, dependency closure, immutable revision history, and operation-input manifests. It should test whether a proposed result can be traced all the way back to source witnesses and identify every unresolved or disputed dependency on that path.
 
-Investigation 080 introduced the first executable source-preserving core. Investigation 081 should strengthen the data architecture before any calendar conversion engine is added.
+Investigation 081 established the first typed graph and structural validator. Investigation 082 should test semantic correctness and complete lineage before any date calculation is attempted.
 
 
 
