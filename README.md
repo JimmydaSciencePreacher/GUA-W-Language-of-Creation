@@ -27,3 +27,15 @@ AI, when working in this repository, may write research records here as research
 - [Clock unit tests](tests/test_clock_evidence.py) — initial evidence-preservation tests.
 
 The current implementation is an evidence-preserving core only. It does not yet perform historical calendar conversion.
+
+
+## Provenance graph implementation
+
+- [Investigation 081](investigations/081-SCHEMA-AND-PROVENANCE-GRAPH-TYPED-RECORDS-AND-TRACEABLE-RELATIONSHIPS.md) — typed records and traceable relationships.
+- [Provenance graph JSON Schema](clock/schema/provenance-graph.schema.json) — graph and node/edge structure.
+- [Graph validator](clock/provenance.py) — structural validation.
+- [P. Berlin P. 13582 provenance fixture](clock/data/pap_berlin_13582.provenance.json) — example witness-to-review chain.
+- [Graph tests](tests/test_provenance_graph.py) — structural validation test definitions.
+- [Clock test workflow](.github/workflows/clock-tests.yml) — automated test workflow.
+
+Structural validity is not historical verification. The example's calendar and regnal rules remain unresolved and no conversion has been performed.
