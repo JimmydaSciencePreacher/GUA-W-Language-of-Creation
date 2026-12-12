@@ -684,3 +684,17 @@ It defines source-preserving distinctions among physical witnesses, facsimiles/i
 **Next investigation 084:** Uncertainty Representation and Propagation Without Premature Resolution.
 
 The established Author → Word → Creation → Witness order, Four-Question Study Method, seven descriptors, two comparison questions, and Triple Constraint Law remain unchanged.
+
+
+## Current continuation: Investigation 084 — Testing GUA-W Against a Formal Mathematical Proof Architecture
+
+**Investigation 084** has been added at `investigations/084-TESTING-GUA-W-AGAINST-A-FORMAL-MATHEMATICAL-PROOF-ARCHITECTURE.md`.
+
+The investigation applies the seven existing GUA-W descriptors and Four-Question Study Method to the source-level architecture of the Lean Riemann Hypothesis formalization. It distinguishes mathematical dependency structure, source-level proof construction, and actual verification evidence. It classifies the strongest correspondences as comparable relationships, not identical mechanisms.
+
+**Provisional finding:** GUA-W helps organize an evidence audit of a formal proof architecture, particularly by keeping theorem dependencies, proof terms, build output, transitive axioms, and independent kernel replay distinct. This case does not show that GUA-W proves RH, improves the Lean proof, or is universally superior.
+
+**Verification boundary:** The companion record 042-RH-23 still reports that the pinned full build, transitive axiom report, and independent kernel replay have not been established. Investigation 084 does not promote those statuses.
+
+**Next investigation 085:** Dependency Closure as a Test of the Witness — compare a source-level dependency map with the actual Lean dependency graph, if the pinned build environment can provide it. The existing GUA-W architecture and method remain unchanged.
+
