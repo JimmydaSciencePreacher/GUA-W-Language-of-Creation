@@ -145,3 +145,5 @@ Each entry identifies:
 - link to the full investigation.
 
 An investigation may connect to other fields, but cross-disciplinary links must state whether they identify the same mechanism, a comparable relationship, an analogy, a surface resemblance, or an unresolved connection.
+
+| [084](investigations/084-TESTING-GUA-W-AGAINST-A-FORMAL-MATHEMATICAL-PROOF-ARCHITECTURE.md) | Testing GUA-W Against a Formal Mathematical Proof Architecture | Mathematical logic, analytic number theory, formal proof verification, Lean theorem proving, automorphic representation theory, dependency analysis, epistemology, and research methodology | Applies the seven descriptors and Four-Question Method to the RH formalization; distinguishes source architecture, proof construction, and verification; finds provisional descriptive value without claiming a new theorem or completed kernel verification |
